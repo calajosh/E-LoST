@@ -116,7 +116,6 @@ def get_word_examples(d, location, direction, count=9):
             words.append(w)
     return spread(words, count)
 
-# 6 sample sentences only, with attribution in UI
 def get_story_examples(d, location, direction, count=6):
     if location != "Bantayan":
         return []
@@ -185,8 +184,9 @@ st.markdown(f"""
 <style>
   {theme_css(st.session_state.theme_mode)}
   .stApp {{ background:var(--bg) !important; color:var(--text) !important; }}
-  .block-container {{ max-width:680px; padding:0.6rem 1rem 3rem; }}
-  header[data-testid="stHeader"] {{ background:transparent; }}
+  .block-container {{ max-width:680px; padding:1rem 1rem 3rem; }}
+  header[data-testid="stHeader"] {{ display:none !important; }}
+  [data-testid="stToolbar"] {{ display:none !important; }}
   .stApp p, .stApp label, .stApp span, .stApp div,
   [data-testid="stMarkdownContainer"] p, [data-testid="stWidgetLabel"] p,
   [data-testid="stRadio"] label p, [data-testid="stCaptionContainer"] p,
@@ -221,8 +221,7 @@ st.markdown(f"""
   textarea {{ border:1.5px solid #38bdf8 !important; }}
   div[data-testid="stRadio"] > div {{ gap:8px; flex-wrap:wrap; }}
   div[data-testid="stExpander"] {{ background:var(--expander) !important; border:1px solid var(--border); border-radius:16px; margin-top:16px; }}
-  div[data-testid="stSegmentedControl"] button {{ min-height:36px; font-size:13px; font-weight:700; }}
-  @media (max-width:640px) {{ .block-container {{ padding:0.5rem 0.85rem 2.5rem; }} }}
+  @media (max-width:640px) {{ .block-container {{ padding:0.8rem 0.85rem 2.5rem; }} }}
 </style>
 """, unsafe_allow_html=True)
 
@@ -232,8 +231,8 @@ with c_logo:
                 '<div class="elost-name">Escala Location-Sensitive Translator</div>',
                 unsafe_allow_html=True)
 with c_theme:
-    st.segmented_control("Theme", ["Device", "Light", "Night"], key="theme_mode",
-                         label_visibility="collapsed")
+    st.radio("Theme", ["Device", "Light", "Night"], key="theme_mode",
+             horizontal=True, label_visibility="collapsed")
 
 st.markdown('<div class="elost-tag">Never lost in translation.</div>'
             '<div class="elost-help">1. Check location &nbsp; 2. Type a word &nbsp; 3. Tap Translate</div>',
@@ -355,9 +354,48 @@ with st.expander("Settings: location", expanded=False):
     else:
         st.caption(f"Manual mode: {st.session_state.override}. GPS, lat/long, and ZIP are hidden.")
 
-with st.expander("About the sources", expanded=False):
-    st.caption("Carabio-Sexon (2007) main, Binantayanon (Bantayan). Layague (2016) supplement. Wolff (1972) Cebuano supplement. Baran (2023, 2024) Linawis detection only, not translation. No Sinantapihanun (Santa Fe) lexicon yet.")
-    st.caption("Sample sentences are short excerpts for educational demonstration, credited to Carabio-Sexon (2007). Source PDFs are not redistributed in this repository.")
+with st.expander("How E-LoST decides", expanded=False):
+    st.markdown("""
+**E-LoST is rule-based.** It does not guess. Location selects the dialect,
+then it matches words against the sources below.
+
+**1. Location — GPS / ZIP / manual switch**
+
+Used for: inside Bantayan Island = Bantayanon mode, outside = Cebuano mode.
+ZIP 6052 Bantayan, 6053 Madridejos, 6047 Santa Fe.
+
+**2. Main dictionary — Carabio-Sexon (2007)**
+
+Carabio-Sexon, M. (2007). *Bantayanon: A Lexical Comparison and
+Sociolinguistic Description.* MSU-Iligan Institute of Technology.
+
+Used for: English ↔ Bantayanon / Cebuano word pairs, Binantayanon
+(Bantayan Municipality), plus 6 sample story sentences.
+
+**3. Bantayanon supplement — Layague (2016)**
+
+Layague, E. (2016). *Bantayanon-English nga Diksyonaryo.*
+
+Used for: Bantayanon → English words not in Carabio-Sexon.
+
+**4. Cebuano supplement — Wolff (1972)**
+
+Wolff, J. U. (1972). *A Dictionary of Cebuano Visayan.*
+
+Used for: Cebuano ↔ English words not in Carabio-Sexon.
+
+**5. Linawis markers — Baran (2023, 2024)**
+
+Baran, J. (2023). *Amini ang Linawis.* UP Working Papers in Linguistics, 2(2).
+
+Baran, J. (2024). *Amo Lat.* The Archive, 5(1).
+
+Used for: detection note only, not translation.
+
+Note: words not found are shown in [brackets], not guessed.
+No Sinantapihanun (Santa Fe) lexicon yet. Source PDFs are not
+redistributed in this repository.
+    """)
     st.caption(" | ".join(f"{k}: {len(v)}" for k, v in d.items()))
 
 st.markdown("""
