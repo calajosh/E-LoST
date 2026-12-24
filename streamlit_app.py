@@ -1,7 +1,8 @@
 """
 E-LoST - Escala Location-Sensitive Translator
 Never lost in translation.
-streamlit_app.py beside README.md, data/ in repo root
+Special Problem project for INC completion, presentation and defense.
+streamlit_app.py beside README.md, data/ and sources/ in repo root
 
 8 CSV in data/:
   bantayanon_cebuano_english_carabio_sexon2007.csv
@@ -12,6 +13,8 @@ streamlit_app.py beside README.md, data/ in repo root
   cebuano_uncertain_wolff1972.csv
   linawis_amini_features_baran2023.csv
   linawis_amo_lat_features_baran2024.csv
+
+sources/ = PDF sources for citation/verification, app does not read them
 """
 import csv, re, unicodedata
 from pathlib import Path
