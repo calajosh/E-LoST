@@ -1,0 +1,698 @@
+﻿id,english,bantayanon,cebuano,hiligaynon,samar_leyte,masbateno,list_type,source_page
+SW-001,Hand,Kamot,Kamot,Kamot,Kamot,Kamot,Swadesh_200,133
+SW-002,Left,Wa,Wa,Wala,Wala,Wala,Swadesh_200,133
+SW-003,Right,Tuo,Tuo,Tuo,Tuo,Tuo,Swadesh_200,133
+SW-004a,Foot/leg,Tiil,Tiil,Tiil,Tiil,Tiil,Swadesh_200,133
+SW-004b,Foot/leg,Siki,Tiil,Tiil,Tiil,Tiil,Swadesh_200,133
+SW-005,Walk,Lakat,Lakaw,Lakat,Lakat,Lakat,Swadesh_200,133
+SW-006a,Road,Dan,Dan,Dalan,Kalsada,Kamino,Swadesh_200,133
+SW-006b,Road,Dyanon,Dan,Dalan,Kalsada,Kamino,Swadesh_200,133
+SW-007,Come,Dali ngari,Dali,Palapit,Kadi,Kadi,Swadesh_200,133
+SW-008,Turn,Tuyok,Tuyok,Liso,Libot,Liko,Swadesh_200,133
+SW-009,Swim,Langoy,Langoy,Langoy,Langoy,Langoy,Swadesh_200,133
+SW-010,Dirty,Mahigko,Hugaw,Mahigko,Mahugaw,Maati,Swadesh_200,133
+SW-011,Dust,Abog,Abog,Yab-ok,Tapo-tapo,Alpog,Swadesh_200,133
+SW-012,Skin,Panit,Panit,Panit,Panit,Panit,Swadesh_200,133
+SW-013,Back,Likod,Likod,Likod,Bungkog,Likod,Swadesh_200,133
+SW-014,Belly,Tyan,Tiyan,Tiyan,Tiyan / Buyay,Bilbil,Swadesh_200,133
+SW-015,Bone,Bukog,Bukog,Tul-an,Tulan,Bukog / Tul-ang,Swadesh_200,133
+SW-016,Guts,Tina-i,Tina-i,Tina-i,Tina-i / Ilub,Tina-i,Swadesh_200,133
+SW-017,Liver,Atay,Atay,Atay,Atay,Atay,Swadesh_200,133
+SW-018,Breast,Suso,Tutoy,Suso,Suso,Dodo,Swadesh_200,133
+SW-019,Shoulder,Abaga,Abaga,Abaga,Sugbong,Abaga,Swadesh_200,133
+SW-020,Knowledge,Hibawo,Kahibalo / Kaalam,Ihibalo,Hibaro,Dunong,Swadesh_200,133
+SW-021,Think,Huna-huna,Huna-huna,Huna-huna,Huna-huna,Huna,Swadesh_200,133
+SW-022,Fear,Kahadlok,Kahadlok,Kahadlok,Kahadlok,Kahadlok,Swadesh_200,133
+SW-023,Blood,Dugo,Dugo,Dugo,Dugo,Dugo,Swadesh_200,133
+SW-024,Head,O,Ulo,Ulo,Ulo,Ulo,Swadesh_200,133
+SW-025,Neck,Liog,Liog,Liog,Liog,LIog,Swadesh_200,133
+SW-026,Head/hair,Buhok,Buhok,Buhok,Buhok,Buhok,Swadesh_200,133
+SW-027a,Nose,Ilong,Ilong,Ilong,Irong,Irong,Swadesh_200,133
+SW-027b,Nose,Syonghan,Ilong,Ilong,Irong,Irong,Swadesh_200,133
+SW-028,Breathe,Ginhawa,Ginhawa,Ginhawa,Ginhawa,Ginhawa / Hangos,Swadesh_200,133
+SW-029,Sniff,Simhot,Hingos,Simhot,Simhot / Singhot,Singhot,Swadesh_200,133
+SW-030,Mouth,Ba-ba,Ba-ba,Ba-ba,Ba-ba,Ba-ba,Swadesh_200,134
+SW-031,Tooth,Ngipon,Ngipon,Ngipon,Ngipon,Ngipon,Swadesh_200,134
+SW-032,Tongue,Dila,Dila,Dila,Dila,Dila,Swadesh_200,134
+SW-033,Laugh,Katawa,Katawa,Kadlaw,Tawa,Tawa,Swadesh_200,134
+SW-034,Cry,Tangis,Hilak,Hibi,Tuok,Tangis,Swadesh_200,134
+SW-035,Vomit,Suka,Suka,Suka,Suka,Suka,Swadesh_200,134
+SW-036,Spit,Luwa,Luwa,Dupla,Lura,Luda,Swadesh_200,134
+SW-037,Eat,Kaon,Kaon,Kaon,Kaon,Kaon,Swadesh_200,134
+SW-038,Chew,Usap,Usap,Usap,Samsam,Supa,Swadesh_200,134
+SW-039,Cook,Luto,Luto,Luto,Luto,Luto,Swadesh_200,134
+SW-040,Drink,Inom,Inom,Inom,Inom,Inom,Swadesh_200,134
+SW-041a,Bite,Kagat,Paak / Ingkib,Kagat,Kagat,Kagat,Swadesh_200,134
+SW-041b,Bite,Pang-it,Paak / Ingkib,Kagat,Kagat,Kagat,Swadesh_200,134
+SW-042,Suck,Supsop,Supsop,Supsop,Supsop,Supsop,Swadesh_200,134
+SW-043,Ear,Dawunggan,Dunggan,Dalunggan,Talinga,Talinga,Swadesh_200,134
+SW-044,Hear,Pamati,Paminaw,Pamati,Pamati / Bati,Bati,Swadesh_200,134
+SW-045a,Eye,Mata,Mata,Mata,Mata,Mata,Swadesh_200,134
+SW-045b,Eye,Maslok,Mata,Mata,Mata,Mata,Swadesh_200,134
+SW-046a,See,Lantaw,Tan-aw,Tan-aw,Kita,Kita,Swadesh_200,134
+SW-046b,See,Ta-naw,Tan-aw,Tan-aw,Kita,Kita,Swadesh_200,134
+SW-047,Yawn,Laghab,Huy-ab,Pangoy-ab,Huyam,Huy-ab,Swadesh_200,134
+SW-048a,Sleep,Tog,Tulog,Tulog,Katurog,Katurog,Swadesh_200,134
+SW-048b,Sleep,Tyog,Tulog,Tulog,Katurog,Katurog,Swadesh_200,134
+SW-048c,Sleep,Pislok,Tulog,Tulog,Katurog,Katurog,Swadesh_200,134
+SW-048d,Sleep,Tuslok,Tulog,Tulog,Katurog,Katurog,Swadesh_200,134
+SW-049,Lie down,Higda,Higda,Higda,Higda,Higda,Swadesh_200,134
+SW-050,Dream,Damgo,Damgo,Damgo,Inop,Damgo,Swadesh_200,134
+SW-051,Sit,Lingkod,Lingkod,Pungko,Lingkod,Ingkod,Swadesh_200,134
+SW-052,Stand,Tindog,Tindog,Tindog,Tukdaw,Tindog,Swadesh_200,134
+SW-053,Person,Tawo,Tawo,Tawo,Tawo,Tawo,Swadesh_200,134
+SW-054,Man,Lyaki,Lalaki,Lalaki,Lalaki,Lalaki,Swadesh_200,134
+SW-055,Woman,Babaye,Babaye,Babaye,Babaye,Babaye,Swadesh_200,134
+SW-056,Child,Puya,Bata,Bata,Bata,Bata,Swadesh_200,134
+SW-057,Husband,Bana,Bana,Bana,Asawa,Asawa,Swadesh_200,134
+SW-058,Wife,Asawa,Asawa,Asawa,Asawa,Asawa,Swadesh_200,134
+SW-059,Mother,Iloy,Inahan,Nanay,Nanay,Nanay / Iloy / Manay,Swadesh_200,134
+SW-060,Father,Amay,Amahan,Amay,Tatay,Tatay,Swadesh_200,134
+SW-061,House,Byay,Balay,Balay,Balay,Balay,Swadesh_200,134
+SW-062,Roof,Atop,Atop,Atop,Atop,Atop,Swadesh_200,134
+SW-063,Name,Ngan,Ngalan,Ngalan,Ngaran,Ngaran,Swadesh_200,134
+SW-064a,Say,Sulti,Sulti,Hambal,Siring,Sabi,Swadesh_200,135
+SW-064b,Say,Siling,Sulti,Hambal,Siring,Sabi,Swadesh_200,135
+SW-065,Rope,Pisi,Pisi,Higot,Pisi,Pisi,Swadesh_200,135
+SW-066a,Tie,Higot,Hikot,Gaid,Higot,Higot,Swadesh_200,135
+SW-066b,Tie,Butok,Hikot,Gaid,Higot,Higot,Swadesh_200,135
+SW-067,Sew,Tahi,Tahi,Tahi,Tahi,Tahi,Swadesh_200,135
+SW-068,Needle,Dagum,Dagum,Dagum,Dagum,Dagum,Swadesh_200,135
+SW-069,Hunt,Mangayam,Mangayam,Mangayam,Panganop,Hanap,Swadesh_200,135
+SW-070,Shoot,Tiro,Pusil,Tiro,Pusila,Badila,Swadesh_200,135
+SW-071,Stab,Dunggab,Dunggab,Buno,Buno,Saksak,Swadesh_200,135
+SW-072,Hit,Igo,Igo,Igo,Igo,Igo,Swadesh_200,135
+SW-073,Steal,Kawat,Kawat,Mangawat,Kawat,Kawat,Swadesh_200,135
+SW-074,Kill,Buno,Mipatay,Buno,Pinatay,Pinatay,Swadesh_200,135
+SW-075,Die,Bag-as,Patay,Patay,Patay,Patay,Swadesh_200,135
+SW-076,Alive,Buhi,Buhi,Buhi,Buhi,Buhay,Swadesh_200,135
+SW-077,Scratch,Karot,Kas-kas,Kalot,Kalot,Karot,Swadesh_200,135
+SW-078,Cut/chop,Utod,Putol,Utod,Utod,Utod,Swadesh_200,135
+SW-079,Wood,Kahoy,Kahoy,Kahoy,Kahoy,Kahoy,Swadesh_200,135
+SW-080,Split,Buwag,Pikas,Pihak,Tabas,Pihaki,Swadesh_200,135
+SW-081,Sharp,Tawom,Hait,Talum,Matarom,Matarom,Swadesh_200,135
+SW-082,Dull,Haboy,Habulan,Mahabol,Bulok,Mahabol / Manangol,Swadesh_200,135
+SW-083,Work,Obra,Trabaho,Obra,Trabaho,Trabaho,Swadesh_200,135
+SW-084,Plant,Tanom,Tanom,Tanom,Tanom,Tanom,Swadesh_200,135
+SW-085,Choose,Pili,Pili,Pili,Pili,Pili,Swadesh_200,135
+SW-086,Grow,Tubo,Tubo,Tubo,Tubo,Tubo,Swadesh_200,135
+SW-087,Swell,Hubag,Hubag,Banog,Hubag,Hubag,Swadesh_200,135
+SW-088,Squeeze,Pig-ot,Puga,Puga,Puga,Puga,Swadesh_200,135
+SW-089,Hold,Gunit,Gunit,Kapot,Kapot,Kapot / Udunga,Swadesh_200,135
+SW-090,Dig,Kawot,Kawot,Kutkot,Kutkot,Kutkot,Swadesh_200,135
+SW-091,Buy,Palit,Palit,Bakal,Palit,Bakal,Swadesh_200,135
+SW-092,Open,Abli,Abli,Abre,Abri,Abri,Swadesh_200,135
+SW-093,Pound,Dok-dok,Lubok,Bayo,Bayo,Bayo / Hanot,Swadesh_200,135
+SW-094,Throw,Buno,Labay,Haboy,Labog,Ipilak,Swadesh_200,135
+SW-095a,Fall,Hunlak,Tagak / Hulog,Nahulog,Hulog,Hulog,Swadesh_200,135
+SW-095b,Fall,Taktak,Tagak / Hulog,Nahulog,Hulog,Hulog,Swadesh_200,135
+SW-096,Dog,Iro,Iro,Ido,Ido,Ido,Swadesh_200,135
+SW-097,Bird,Langgam,Langgam,Pis-pis,Tamsi,Sapat,Swadesh_200,135
+SW-098,Egg,Itlog,Itlog,Itlog,Bonay,Itlog,Swadesh_200,135
+SW-099,Feather,Balhibo,Balhibo,Balahibo,Barahibo,Barahibo,Swadesh_200,135
+SW-100,Wing,Pako,Pako,Pakpak,Pako,Pakpak,Swadesh_200,135
+SW-101,To fly,Lupad,Lupad,Lupad,Lupad,Lupad,Swadesh_200,135
+SW-102,Rat,Ilaga,Ilaga,Ilaga,Yatot,Iraga,Swadesh_200,135
+SW-103,Meat/flesh,Karne,Karne,Karne,Karne,Karne,Swadesh_200,136
+SW-104,Fat,Tambok,Tambok,Tambok,Matambok,Mataba,Swadesh_200,136
+SW-105,Tail,Ikog,Ikog,Ikog,Ikog,Ikog,Swadesh_200,136
+SW-106,Snake,Bitin,Bitin,Man-og,Halas,Sawa,Swadesh_200,136
+SW-107,Earthworm,Wago,Wati,Lago,Wati,Wati,Swadesh_200,136
+SW-108a,Louse,Kuto,Kuto,Kuto,Kuto,Kuto,Swadesh_200,136
+SW-108b,Louse,Kuslad,Kuto,Kuto,Kuto,Kuto,Swadesh_200,136
+SW-109,Mosquito,Tagnok,Lamok,Lamok,Namok,Namok,Swadesh_200,136
+SW-110,Spider,Lawa-lawa,Kaka,Damang,Lawa-lawa,Lawa,Swadesh_200,136
+SW-111,Fish,Isda,Isda,Isda,Isda,Isda,Swadesh_200,136
+SW-112,Rotten,Dunot,Dunot,Dunot,Dunot,Dunot,Swadesh_200,136
+SW-113,Branch,Sanga,Sanga,Sanga,Sanga,Sanga,Swadesh_200,136
+SW-114,Leaf,Dahon,Dahon,Dahon,Dahon,Dahon,Swadesh_200,136
+SW-115,Root,Gamot,Gamot,Gamot,Gamot,Gamot,Swadesh_200,136
+SW-116,Flower,Buwak,Bulak,Bulak,Bukad,Burak,Swadesh_200,136
+SW-117,Fruit,Prutas,Prutas,Prutas,Prutas,Prutas,Swadesh_200,136
+SW-118,Grass,Balili,Sagbot,Hilamon,Banwa,Dinghot,Swadesh_200,136
+SW-119,Earth,Kalibutan,Kalibutan,Kalibutan,Kalibutan,Mundo,Swadesh_200,136
+SW-120,Stone,Bato,Bato,Bato,Bato,Bato,Swadesh_200,136
+SW-121,Sand,Baybay,Balas,Baras,Baras,Baybay,Swadesh_200,136
+SW-122,Water,Tubig,Tubig,Tubi,Tubig,Tubig,Swadesh_200,136
+SW-123,Flow,Anod,Bul-og,Ilig,Awas,Awas,Swadesh_200,136
+SW-124,Sea,Dagat,Dagat,Lawod,Dagat,Dagat,Swadesh_200,136
+SW-125,Salt,Asin,Asin,Asin,Asin,Asin,Swadesh_200,136
+SW-126,Lake,Lanaw,Lawa,Sapa,Lanaw,Lanaw,Swadesh_200,136
+SW-127,Forest,Bukid,Lasang,Kagulangan,Kagurangan,Kadlagan,Swadesh_200,136
+SW-128,Sky,Langit,Kapunawpunawan / Panganod,Langit,Langit,Langit,Swadesh_200,136
+SW-129,Moon,Buwan,Buwan,Bulan,Bulan,Bulan,Swadesh_200,136
+SW-130,Star,Bituon,Bituon,Bituon,Bituon,Bituon,Swadesh_200,136
+SW-131,Cloud,Panganod,Panganod,Panganod,Dampog,Dampog,Swadesh_200,136
+SW-132,Rain,Uwan,Ulan,Ulan,Uran,Uran,Swadesh_200,136
+SW-133,Thunder,Dawodog,Dugdog,Daguob,Dalugdog,Dalugdog,Swadesh_200,136
+SW-134,Lightning,Lipak,Kilat,Kilat,Kikidlat,Kidlat,Swadesh_200,136
+SW-135,Wind,Hangin,Hangin,Hangin,Hangin / Harupoy,Hangin,Swadesh_200,136
+SW-136,Blow,Huyop,Huyop,Huyop,Huyop,Huyop,Swadesh_200,136
+SW-137,Hot,Mainit,Init,Mainit,Paso,Mainit,Swadesh_200,136
+SW-138,Cold,Matugnaw,Tugnaw,Matugnaw,Mahagkot,Matugnaw / Hagkot,Swadesh_200,137
+SW-139,Dry,Uga,Uga,Uga,Mamara,Mara,Swadesh_200,137
+SW-140,Dry up,Nauga,Nauga,Nauga,Nagmara,Nagmara,Swadesh_200,137
+SW-141,Wet,Hupit,Basa,Basa,Mahulos,Basa,Swadesh_200,137
+SW-142,Heavy,Bug-at,Bug-at,Mabug-at,Mabug-at,Mabug-at,Swadesh_200,137
+SW-143,Fire,Kyayo,Kalayo,Kalayo,Kalayo,Kalayo,Swadesh_200,137
+SW-144,Burn,Sunog,Sunog,Sunog,Sunog,Paso,Swadesh_200,137
+SW-145,Smoke,Aso,Aso,Aso,Aso,Aso,Swadesh_200,137
+SW-146,Black,Itom,Itom,Itom,Itom,Itom,Swadesh_200,137
+SW-147,White,Puti,Puti,Puti,Busag,Puti,Swadesh_200,137
+SW-148,Red,Pwa,Pula,Pula,Pula,Pula,Swadesh_200,137
+SW-149,Yellow,Yellow,Dag,Dalag,Dulaw,Dulaw,Swadesh_200,137
+SW-150,Small,Dyutay,Gamay,Diyutay,Guti-ay,Diutay,Swadesh_200,137
+SW-151,Big,Dako,Dako,Dako,Dako,Dako,Swadesh_200,137
+SW-152,Short,Lip-ot,Mubo,Manubo,Halipot,Himobo / Halip-ot,Swadesh_200,137
+SW-153,Long (objects),Laba,Taas,Malaba,Halaba,Halaba,Swadesh_200,137
+SW-154,thin (objects),Manipis,Nipis,Manipis,Manipis,Manipis,Swadesh_200,137
+SW-155,Thick (objects),Baga,Baga,Madamol,Madakmol,Madakmol,Swadesh_200,137
+SW-156,Narrow,Masi-ot,Kip-ot,Makitid,Haligot,Halip-ot,Swadesh_200,137
+SW-157,Wide,Lapad,Lapad,Malapad,Halapad,Halapad,Swadesh_200,137
+SW-158,Sick/painful,Nagmasakit,Sakit,Masakit,Masakit,Masakit,Swadesh_200,137
+SW-159,Shy/ashamed,Naawo,Naulaw,Mahuloy-on,Naawod,Naalo,Swadesh_200,137
+SW-160,Old,Daan,Daan,Daan,Daan,Daan,Swadesh_200,137
+SW-161,New,Bag-o,Bag-o,Bag-o,Bag-o,Bag-o,Swadesh_200,137
+SW-162,Good,Maayo,Maayo,Maayo,Maupay,Maayo,Swadesh_200,137
+SW-163,Bad,Dili Maayo,Bati / Dautan,Malain,Maraot,Maraot,Swadesh_200,137
+SW-164,True/correct,Matuod,Tinuod,Matuod,Tuod,Matuod,Swadesh_200,137
+SW-165a,Night,Ga-bi,Gabii,Gab-i,Gab-i,Gab-I,Swadesh_200,137
+SW-165b,Night,Gab-i,Gabii,Gab-i,Gab-i,Gab-I,Swadesh_200,137
+SW-166,Day,Adlaw,Adlaw,Adlaw,Adlaw,Adlaw,Swadesh_200,137
+SW-167,Year,Tuig,Tuig,Tuig,Tuig,Tuig,Swadesh_200,137
+SW-168,When,San-o,Anus-a,San-o,San-o,San-o,Swadesh_200,137
+SW-169,Hide,Tago,Tago,Gintago,Tago,Tago,Swadesh_200,138
+SW-170a,Climb,Saka,Katkat,Saka,Saka,Sakat,Swadesh_200,138
+SW-170b,Climb,Takyas,Katkat,Saka,Saka,Sakat,Swadesh_200,138
+SW-171,At,Sa,Sa,Sa,Ha,Sa,Swadesh_200,138
+SW-172,In/inside,Syud,Sulod,Sulod,Hasulod / Sakub,Sulod,Swadesh_200,138
+SW-173,Above,Igbaw,Ibabaw,Ibabaw,Igbaw,Ibabaw,Swadesh_200,138
+SW-174,Below,Ubos,Ubos,Idalom,Ubos,Ubos,Swadesh_200,138
+SW-175,This,Ini,Kini,Ini,Ini,Ini,Swadesh_200,138
+SW-176,That/(2p),Ina,Kana,Ina,Ito,Ina,Swadesh_200,138
+SW-177,That/(3p),Ina,Kana,Ina,Adto,Ina,Swadesh_200,138
+SW-178,Near,Lapit,Duol,Lapit,Hirani,Halapit,Swadesh_200,138
+SW-179,Far,Layo,Layo,Malayo,Harayo,Harayo,Swadesh_200,138
+SW-180,Where,Hain,Diin / Asa,Diin,Hain / Diin,Diin,Swadesh_200,138
+SW-181,I,Ako,Ako,Ako,Ako,Ako,Swadesh_200,138
+SW-182,Thou,Ikaw,Ikaw,Ikaw,Ikaw,Ikaw,Swadesh_200,138
+SW-183,He/She,Sya,Siya,Siya,Hiya,Siya,Swadesh_200,138
+SW-184,Who,Sin-o,Kinsa,Sin-o,Hino,Sin-o,Swadesh_200,138
+SW-185,Other,Iban,Uban,Iban,Iba,Iba,Swadesh_200,138
+SW-186,All,Tanan,Tanan,Tanan,Ngatanan,Tanan,Swadesh_200,138
+SW-187,And/with,Kag,Ug,Kag,Ngan / Ug,Kag,Swadesh_200,138
+SW-188,If,Kon,Kon,Kon,Kon,Kon,Swadesh_200,138
+SW-189,How,Giano,Giunsa,Paano,Gin-ano / Tipaonano,Pan-o,Swadesh_200,138
+SW-190,No/Not,Dili,Di,Indi,Diri,Dili / Habo,Swadesh_200,138
+SW-191,Count,Ihap,Ihap,Isip,Ihap,Bilang,Swadesh_200,138
+SW-192,One,Usa,Usa,Isa,Usa,Usad,Swadesh_200,138
+SW-193,Two,Duha,Duha,Duha,Duha,Duha,Swadesh_200,138
+SW-194,Three,Tyo,Tulo,Tatlo,Tulo,Tulo,Swadesh_200,138
+SW-195,Four,Upat,Upat,Apat,Upat,Upat,Swadesh_200,138
+SW-196,We (inc.),Kita,Kita,Kita,Kita,Kita,Swadesh_200,138
+SW-197,We (exc.),Kami,Kami,Kami,Kami,Kami,Swadesh_200,138
+SW-198,You,Ikaw,Ikaw,Ikaw,Ikaw,Ikaw,Swadesh_200,138
+SW-199,They,Sila,Sila,Sila,Hira,Sinda,Swadesh_200,138
+SW-200,What,Nano,Unsa,Ano,Ano,Nano,Swadesh_200,138
+SIL-001,Head,O,Ulo,Ulo,Ulo,Ulo,SIL_245,139
+SIL-002,Hair,Buhok,Buhok,Buhok,Buhok,Buhok,SIL_245,139
+SIL-003,Eyebrow,Kilay,Kilay,Kilay,Kiray,Kiray,SIL_245,139
+SIL-004a,Eyes,Mata,Mata,Mata,Mata,Mata,SIL_245,139
+SIL-004b,Eyes,Maslok,Mata,Mata,Mata,Mata,SIL_245,139
+SIL-005a,Nose,Ilong,Ilong,Ilong,Irong,Irong,SIL_245,139
+SIL-005b,Nose,Syonghan,Ilong,Ilong,Irong,Irong,SIL_245,139
+SIL-006,Teeth,Ngipon,Ngipon,Ngipon,Ngipon,Ngipon,SIL_245,139
+SIL-007,Mouth,Baba,Baba,Baba,Baba,Baba,SIL_245,139
+SIL-008,Tongue,Dila,Dila,Dila,Dila,Dila,SIL_245,139
+SIL-009,Ears,Dawunggan,Dunggan,Dalunggan,Talinga,Talinga,SIL_245,139
+SIL-010,Knee,Tuhod,Tuhod,Tuhod,Tuhod,Tuhod,SIL_245,139
+SIL-011a,Feet,Tiil,Tiil,Tiil,Tiil,Tiil,SIL_245,139
+SIL-011b,Feet,Siki,Tiil,Tiil,Tiil,Tiil,SIL_245,139
+SIL-012,Leg,Bitiis,Bitiis,Batiis,Bitiis,Batiis,SIL_245,139
+SIL-013,Nails,Kuko,Kuko,Kuko,Kulo,Kuko,SIL_245,139
+SIL-014,Sole,Lapa-lapa,Lapa-lapa,Tikod,Rapadapa,Dapa-dapa,SIL_245,139
+SIL-015,Body,Lawas,Lawas,Lawas,Lawas,Lawas,SIL_245,139
+SIL-016,Toes,Tudlo,Kuyamoy,Tudlo,Tudlo,Tudlo,SIL_245,139
+SIL-017a,Genitals,Luso,Kinatawo,Kinatawo,Kinatawo,Kinatawo,SIL_245,139
+SIL-017b,Genitals,Bangag,Kinatawo,Kinatawo,Kinatawo,Kinatawo,SIL_245,139
+SIL-018,Skin,Panit,Panit,Panit,Panit,Panit,SIL_245,139
+SIL-019,Arm,Bukton,Bukton,Butkon,Braso,Braso,SIL_245,139
+SIL-020,Back,Likod,Likod,Likod,Bungkog,Likod,SIL_245,139
+SIL-021,Chin,Simod,Suwang,Sag-ong,Sulang,Sulang,SIL_245,139
+SIL-022,Elbow,Siko,Siko,Siko,Siko,Siko,SIL_245,139
+SIL-023,Forehead,Agtang,Agtang,Agtang,Agtang,Agtang,SIL_245,139
+SIL-024,Rib,Gusok,Gusok,Gusok,Gusok,Gusok,SIL_245,139
+SIL-025,Throat,But-oy,Tutunlan,Tutunlan,Bot-ol,Bot-ol,SIL_245,139
+SIL-026,Thumb,Kumagko,Kumagko,Kamalagko,Tamoragko,Tangugurang,SIL_245,139
+SIL-027,Leaf,Dahon,Dahon,Dahon,Dahon,Dahon,SIL_245,140
+SIL-028,Ginger,Luy-a,Luy-a,Luy-a,Luy-a,Luy-a,SIL_245,140
+SIL-029,Papaya fruit,Kapayas,Kapayas,Kapayas,Kapayas,Kapayas,SIL_245,140
+SIL-030,Deer,Usa,Usa,Usa,Bugsok,Usa,SIL_245,140
+SIL-031,Sugarcane,Tubo,Tubo,Tubo,Tubo,Tubo,SIL_245,140
+SIL-032,Eggplant,Tawong,Talong,Talong,Tarong,Tarong,SIL_245,140
+SIL-033,Bean,Bitsoylas,Batong,Balatong,Balatong / Hantak,Latoy,SIL_245,140
+SIL-034,Bird,Langgam,Langgam,Pis-pis,Tamsi,Sapat,SIL_245,140
+SIL-035,Butterfly,Alibangbang,Kaba-kaba,Alibangbang,Alibangbang,Alibangbang / Kulibangbang,SIL_245,140
+SIL-036,Coconut,Lubi,Lubi,Lubi,Lubi,Lubi,SIL_245,140
+SIL-037,Corn,Mais,Mais,Mais,Mais,Mais,SIL_245,140
+SIL-038,Cotton,Gapas,Gapas,Algodon,Gapas,Gapas,SIL_245,140
+SIL-039,Forest,Bukid,Lasang,Kagulangan,Kagurangan,Kadlagan,SIL_245,140
+SIL-040,Fruit,Prutas,Prutas,Prutas,Prutas,Prutas,SIL_245,140
+SIL-041,Grass,Balili,Sagbot,Hilamon,Banwa,Dinghot,SIL_245,140
+SIL-042,Cat,Iring,Iring,Kuring,Misay,Miya,SIL_245,140
+SIL-043,Chicken,Manok,Manok,Manok,Manok,Manok,SIL_245,140
+SIL-044,Duck,Pato,Itik,Pato,Pato,Pato,SIL_245,140
+SIL-045,Horse,Kabayo,Kabayo,Kabayo,Kabayo,Kabayo,SIL_245,140
+SIL-046,Mosquito,Tagnok,Lamok,Lamok,Namok,Namok,SIL_245,140
+SIL-047,Pig,Baboy,Baboy,Baboy,Baboy,Baboy,SIL_245,140
+SIL-048,Bone,Bukog,Bukog,Tul-an,Tulan,Tul-ang,SIL_245,140
+SIL-049,Jaw,Apapangig,Apapangig,Apipingig,Sulang,Sag-ang,SIL_245,140
+SIL-050,Stomach,Tyan,Tiyan,Tiyan,Tiyan,Tiyan,SIL_245,140
+SIL-051a,Penis,Lagay,Oten,Pisot,Sili,Buto,SIL_245,140
+SIL-051b,Penis,Luso,Oten,Pisot,Sili,Buto,SIL_245,140
+SIL-052,Liver,Atay,Atay,Atay,Atay,Atay,SIL_245,141
+SIL-053,Little finger,Kumingking,Kumingking,Kamalingking,Tamuyingking,Gigis,SIL_245,141
+SIL-054,Saliva,Laway,Laway,Laway,Laway,Laway,SIL_245,141
+SIL-055,Gray hair,Uban,Uban,Uban,Uban,Uban,SIL_245,141
+SIL-056,Vein,Ugat,Ugat,Ugat,Ugat,Ugat,SIL_245,141
+SIL-057,Cheek,Aping,Aping,Guya,Nawong,Pisngi,SIL_245,141
+SIL-058,Face,Nawong,Nawong,Guya,Kahimo,Bayhon,SIL_245,141
+SIL-059,Heart,Kasingkasing,Kasingkasing,Korason,Kasingkasing,Puso,SIL_245,141
+SIL-060,Finger,Tudlo,Tudlo,Tudlo,Tudlo,Tudlo,SIL_245,141
+SIL-061,Leader,Dako-dako,Pangulo,Pangulo,Mangulo,Mamuno,SIL_245,141
+SIL-062,Nephew,Pagumangkon nga lyaki,Pagumangkong laki,Hinablos nga lalaki,Umankon,Sobreno,SIL_245,141
+SIL-063,Porridge,Linugaw,Lugaw,Linugaw,Lugaw,Lugaw,SIL_245,141
+SIL-064,Rice grain,Humay,Humay,Humay,Humay,Humay,SIL_245,141
+SIL-065a,Cooked rice,Sinun-ad,Kan-ong humay,Kan-on,Kanon,Kan-on,SIL_245,141
+SIL-065b,Cooked rice,Ka-non,Kan-ong humay,Kan-on,Kanon,Kan-on,SIL_245,141
+SIL-066,Soup,Sabaw,Sabaw,Sabaw,Sabaw,Sabaw,SIL_245,141
+SIL-067a,Good taste of food,Manamit,Lami,Manamit,Marasa,Manamit,SIL_245,141
+SIL-067b,Good taste of food,Lami,Lami,Manamit,Marasa,Manamit,SIL_245,141
+SIL-068,Ladle,Lwag,Luwag,Luwag,Luwag,Sampi,SIL_245,141
+SIL-069,Spoon,Kutsara,Kutsara,Kutsara,Kutsara,Kutsara,SIL_245,141
+SIL-070,Banana,Saging,Saging,Saging,Saging,Saging,SIL_245,141
+SIL-071,Bread,Sopas,Pan / Tinapay,Tinapay,Tinapay,Pan,SIL_245,141
+SIL-072,Fried rice,Sinangyag,Sinangag,Kalo-kalo,Sinanlag,Sinanlag,SIL_245,141
+SIL-073,To fry,Magmantika,Magmantika,Pritohon,Pagprito,Pagprito,SIL_245,141
+SIL-074,Grill,Sugba,Sugba,Sinugba,Sugba / Sinugba,Inihaw,SIL_245,141
+SIL-075,Kitchen,Kusina,Kusina,Kusina,Kusina,Kusina,SIL_245,142
+SIL-076,Milk,Gatas,Gatas,Gatas,Gatas,Gatas,SIL_245,142
+SIL-077,Oil,Lana,Lana,Lana,Lana,Lana,SIL_245,142
+SIL-078,Sour,Maaslom,Aslom,Maaslom,Maaslom,Maaslum,SIL_245,142
+SIL-079,Spices,Lamas,Lamas,Panakot,Panakot,Panakot,SIL_245,142
+SIL-080,Sugar,Kyamay,Kamay / Asukar,Kalamay,Asukar,Asukar,SIL_245,142
+SIL-081,Brave,Maisog,Isog,Maisog,Maisog,Maisog,SIL_245,142
+SIL-082,Coward,Tyawan,Talawan,Matalaw,Matalaw,Matalaw,SIL_245,142
+SIL-083,Trustworthy,Kasaligan,Kasaligan,Masaligan,Katatapuran,Mapiyaran,SIL_245,142
+SIL-084,Love,Gugma,Gugma,Gugma,Gugma,Moot,SIL_245,142
+SIL-085,Rich,Dato,Dato / Adunahan,Manggaranon,Rico,Mayaman,SIL_245,142
+SIL-086a,Poor,Pobre,Pobre / Kabus,Imol,Pobre,Pobre / Kawarad-on,SIL_245,142
+SIL-086b,Poor,Kabus,Pobre / Kabus,Imol,Pobre,Pobre / Kawarad-on,SIL_245,142
+SIL-087,God,Ginoo,Ginoo,Ginoo,Ginoo,Ginoo,SIL_245,142
+SIL-088,Language,Sinultihan,Panultihon,Panghambalanon,Linguahi / Yinaknan,Linguahi,SIL_245,142
+SIL-089,Wind,Hangin,Hangin,Hangin,Hangin / Harupoy,Hangin,SIL_245,142
+SIL-090,Thrifty,Kuripot,Daginotan,Mainot,Kuriput,Kuripot / Tipid,SIL_245,142
+SIL-091,Beg,Mangayo,Mangayo,Pangayo,Pakilimos / Pakimaluoy,Pakilimos / Nakimalooy,SIL_245,142
+SIL-092,Fish hook,Taga,Pasul,Taga,Kawil,Taga,SIL_245,142
+SIL-093,Pan,Kyaha,Kaha,Kalaha,Karaha,Karaha,SIL_245,142
+SIL-094,Pail,Timba,Balde,Balde,Balde,Balde,SIL_245,142
+SIL-095,Basin,Planggana,Planggana,Labador,Planggana,Planggana,SIL_245,142
+SIL-096,Bolo,Sundang,Guna,Binangon,Sundang,Sundang,SIL_245,142
+SIL-097,Banca,Sakayan,Sakayan,Baroto,Sakayan,Baroto,SIL_245,142
+SIL-098,Paddle,Bugsay,Bugsay,Bugsay,Bugsay,Bugsay,SIL_245,142
+SIL-099,Bowl,Yahong,Panaksan,Yahong,Uhataw,Mangko,SIL_245,143
+SIL-100,Brown,Brown,Kape,Kaki,Kayumanggi / Darag,Tsokolet,SIL_245,143
+SIL-101,Cart,Karito,Karumata,Karito,Karumata / Kariton,Kariton,SIL_245,143
+SIL-102,Chair,Siya,Silya / Lingkuranan,Siya,Lingkuran / Linkodan,Ingkodan,SIL_245,143
+SIL-103,Clock,Relo,Relo / Orasan,Relo,Relo / Orasan,Relo,SIL_245,143
+SIL-104,Glass,Baso,Baso,Baso,Baso,Baso,SIL_245,143
+SIL-105,Knife,Korta,Kutsilyo,Kutsilyo,Sipol,Sipol,SIL_245,143
+SIL-106,Lamp,Suga,Lamparilya,Suga,Lamparilya,Lamparilya,SIL_245,143
+SIL-107,Mat,Banig,Banig,Banig,Banig,Banig,SIL_245,143
+SIL-108,Needle,Dagum,Dagum,Dagum,Dagum,Dagum,SIL_245,143
+SIL-109,Table,Lamisa,Lamisa,Lamesa,Lamisa,Lamisa,SIL_245,143
+SIL-110,Umbrella,Payong,Payong,Payong,Payong,Payong,SIL_245,143
+SIL-111,Wood,Kahoy,Kahoy,Kahoy,Kahoy,Kahoy,SIL_245,143
+SIL-112,One,Usa,Usa,Isa,Usa,Usad,SIL_245,143
+SIL-113,Two,Duha,Duha,Duha,Duha,Duha,SIL_245,143
+SIL-114,Three,Tyo,Tulo,Tatlo,Tulo,Tulo,SIL_245,143
+SIL-115,Four,Upat,Upat,Apat,Upat,Upat,SIL_245,143
+SIL-116,Five,Lima,Lima,Lima,Lima,Lima,SIL_245,143
+SIL-117,Six,Unom,Unom,Anum,Unom,Onom,SIL_245,143
+SIL-118,Seven,Pito,Pito,Pito,Pito,Pito,SIL_245,143
+SIL-119,Eight,Waow,Walo,Walo,Walo,Walo,SIL_245,143
+SIL-120,Nine,Syam,Siyam,Siyam,Siyam,Siyam,SIL_245,143
+SIL-121,Ten,Napu,Napulo,Pulo,Napulo,Napulo,SIL_245,143
+SIL-122,One Hundred,Usa ka gatos,Usa ka gatos,Isa ka gatos,Usa ka gatos,Siyen,SIL_245,143
+SIL-123,One thousand,Usa ka libo,Usa ka libo,Isa ka libo,Usa ka yukot,Usad ka libo,SIL_245,143
+SIL-124,Sit down,Lingkod,Lingkod,Pungko,Lingkod / Linkod,Ingkod,SIL_245,144
+SIL-125,Write,Swat,Sulat,Sulat,Surat,Surat,SIL_245,144
+SIL-126,Eat,Kaon,Kaon,Kaon,Kaon,Kaon,SIL_245,144
+SIL-127a,Jump,Lukso,Lukso,Lumpat,Ambak,Lukso,SIL_245,144
+SIL-127b,Jump,Lumpat,Lukso,Lumpat,Ambak,Lukso,SIL_245,144
+SIL-128,Cook,Luto,Luto,Luto,Luto,Luto,SIL_245,144
+SIL-129,Drink,Inom,Inom,Inom,Inom,Inom,SIL_245,144
+SIL-130,Talk,Sulti,Tabi,Hambal,Yakan,Istorya,SIL_245,144
+SIL-131,Help,Tabang,Tabang,Tabang,Bulig,Bulig,SIL_245,144
+SIL-132,Catch,Sawo,Sawo,Salo,Dakop,Dakop,SIL_245,144
+SIL-133,Arrive,Abot,Abot,Abot,Abot,Abot,SIL_245,144
+SIL-134a,Look,Lantaw,Tan-aw,Tulok,Kita,Kitaa,SIL_245,144
+SIL-134b,Look,Ta-naw,Tan-aw,Tulok,Kita,Kitaa,SIL_245,144
+SIL-135,Knock,Tuktok,Tuktok,Panuktok,Tuktok,Tuktok,SIL_245,144
+SIL-136a,Answer,Tug-an,Tubag,Sabat,Baton,Sabat,SIL_245,144
+SIL-136b,Answer,Tubag,Tubag,Sabat,Baton,Sabat,SIL_245,144
+SIL-137,Laugh,Katawa,Katawa,Kadlaw,Tawa,Tawa,SIL_245,144
+SIL-138,Run,Dyagan,Dagan,Dalagan,Dalagan,Dalagan,SIL_245,144
+SIL-139,Wait,Hwat,Hulat,Hulat,Hulat,Hulat,SIL_245,144
+SIL-140,Sister,Utod nga babaye,Igsoong babaye,Utod nga babaye,Bugto nga babaye,Manghod na babaye,SIL_245,144
+SIL-141,Elder sister,Magwang nga babaye,Maguwang nga babaye,Magulang nga babaye,Magurang nga babaye,Magurang na babaye,SIL_245,144
+SIL-142,Younger sister,Manghud nga babaye,Manghud nga babaye,Manghud nga babaye,Manghud nga babaye,Manghud na babaye,SIL_245,144
+SIL-143,sister-inlaw,Bayaw nga babaye,Bayaw nga babaye,Bayaw nga babaye,Bayaw nga babaye,Bayaw na babaye,SIL_245,144
+SIL-144,Brother,Utod nga lyaki,Igsoong lalaki,Utod nga lalaki,Bugto nga lalaki,Kamanghod na lalaki,SIL_245,144
+SIL-145,Older brother,Magwang nga lyaki,Maguwang nga laki,Magulang nga lalaki,Magurang nga lalaki,Subang na lalaki,SIL_245,144
+SIL-146,Brotherin-law,Bayaw nga lyaki,Bayaw nga laki,Bayaw nga lalaki,Bayaw nga lalaki,Bayaw na / Lalaki,SIL_245,144
+SIL-147,Auntie,Tya,Iyaan,Tiya,Dada,Tiya,SIL_245,144
+SIL-148,Uncle,Tyo,Uyuan,Tiyo,Bata,Tiyo,SIL_245,145
+SIL-149,Mother,Iloy,Inahan,Nanay,Nanay,Iloy / Nanay / Manay,SIL_245,145
+SIL-150,Father,Amay,Amahan,Tatay,Tatay,Tatay / Ama,SIL_245,145
+SIL-151,Daughter,Anak nga babaye,Anak nga babaye,Bata nga babaye,Anak nga babaye,Anak na babaye,SIL_245,145
+SIL-152,Son,Anak nga lyaki,Anak nga laki,Bata nga lalaki,Anak nga lalaki,Anak na lalaki,SIL_245,145
+SIL-153,Cousin,Igtindog,Ig-agaw,Paka-isa,Patud,Primo/prima,SIL_245,145
+SIL-154,Grandpa,Lolo,Lolo / Apohang laki,Lolo,Apoy nga lalaki,Lolo,SIL_245,145
+SIL-155,Grandma,Lola,Lola / Apohang baye,Lola,Apoy nga babaye,Lola,SIL_245,145
+SIL-156,Children,Puya,Anak,Kabataan,Anak / Kabataan,Anak,SIL_245,145
+SIL-157,Family,Pamilya,Banay,Pamilya,Pamilya,Pamilya,SIL_245,145
+SIL-158,Male/man,Lyaki,Laki,Lalaki,Lalaki,Lalaki,SIL_245,145
+SIL-159,Female/woman,Babaye,Babaye,Babaye,Babayi,Babaye,SIL_245,145
+SIL-160,Old man,Tiguwang nga lyaki,Tiguwang nga tawo,Tigulang nga lalaki,Lagas,Gurang,SIL_245,145
+SIL-161,Offspring,Lumat,Liwat,Kabataan,Anak,Anak,SIL_245,145
+SIL-162,Husband,Bana,Bana,Bana,Asawa,Asawa,SIL_245,145
+SIL-163,Wife,Asawa,Asawa,Asawa,Asawa,Asawa,SIL_245,145
+SIL-164,Widower,Bawo,Biyudo,Balo,Balo,Balo,SIL_245,145
+SIL-165,Fiancée,Pangasawonon,Sinayuran,Nobya,Konsuelo / Konsuylo,Katrato,SIL_245,145
+SIL-166,Grandchild,Apo,Apo,Apo,Apo,Apo,SIL_245,145
+SIL-167,Nephew,Pagumangkon nga lyaki,Pagumangkong laki,Hinablos nga lalaki,Umangkon,Sobreno,SIL_245,145
+SIL-168,Friend,Amigo/amiga,Amigo/amiga / Higala,Amigo/amiga / Abyan,Sangkay,Amigo/amiga,SIL_245,145
+SIL-169,Enemy,Kaaway,Kaaway,Kaaway,Kaaway,Kaaway,SIL_245,146
+SIL-170,Person,Tawo,Tawo,Tawo,Tawo,Tawo,SIL_245,146
+SIL-171,Young man,Batan-on nga lyaki,Batan-ong laki,Pamatan-on,Batan-on,Batan-on,SIL_245,146
+SIL-172,Younger Brother,Manghud nga lyaki,Manghud nga laki,Manghud nga lalaki,Manghud nga lalaki,Manghud na lalaki,SIL_245,146
+SIL-173,Yesterday,Kakyup,Kagahapon,Kahapon,Kakulop,Kagahapon,SIL_245,146
+SIL-174,Morning,Aga,Buntag,Aga,Aga,Aga,SIL_245,146
+SIL-175a,Early morning,Amagahon,Sayo sa buntag,Kaagahon,Kaagahon,Kaaganhon,SIL_245,146
+SIL-175b,Early morning,Kaadlawon,Sayo sa buntag,Kaagahon,Kaagahon,Kaaganhon,SIL_245,146
+SIL-176,Afternoon,Hapon,Hapon,Hapon,Ligas / Kulop,Hapon,SIL_245,146
+SIL-177,Midday,Udto,Udto,Udto,Udto,Udto,SIL_245,146
+SIL-178a,Night,Gab-i,Gabii,Gab-i,Gab-i,Gab-I,SIL_245,146
+SIL-178b,Night,Ga-bi,Gabii,Gab-i,Gab-i,Gab-I,SIL_245,146
+SIL-179,Tomorrow,Bwas,Ugma,Bwas,Buwas,Buwas,SIL_245,146
+SIL-180,Daytime,Aga,Adlawan,Aga,Adlaw,Adlaw,SIL_245,146
+SIL-181,Tonight,Sara nga gab-i/ga-bi,Karong gabii,Karon sa gab-i,Niyan nga gab-i,Niyan sa gab-I,SIL_245,146
+SIL-182,Dusk,Sawumsum,Kilum-kilum,Kasisidmon,Nagsisirom,Nagasirum,SIL_245,146
+SIL-183,Sell,Baligya,Baligya,Gabaligya,Baligya,Baligya,SIL_245,146
+SIL-184,Choose,Pili,Pili,Gapili,Pili,Pili,SIL_245,146
+SIL-185,Expense,Gasto,Gasto,Kagasto,Gastos,Gastos,SIL_245,146
+SIL-186,Count,Ihap,Ihap,Ga-isip,Ihap,Bilang,SIL_245,146
+SIL-187,Credit,Utang,Utang,Utang,Utang,Utang,SIL_245,146
+SIL-188,Cheap,Barato,Barato,Barato,Barato,Barato,SIL_245,147
+SIL-189,Collect payment,Manukot,Maningil,Manukot,Manukot,Manukot,SIL_245,147
+SIL-190,Payment,Bayad,Bayad,Bayad,Bayad,Bayad,SIL_245,147
+SIL-191,Expensive,Mahal,Mahal,Kamahal,Mahal,Mahal,SIL_245,147
+SIL-192,Free of charge,Libre,Walay bayad,Libre,Libre,Libre,SIL_245,147
+SIL-193,Interest,Tubo,Tanto,Saka,Tubo / Porciento,Porciento,SIL_245,147
+SIL-194a,Bankrupt,Nahapay,Purdoy / Bankaruta,Naputo,Naputo / Lugi,Lugi,SIL_245,147
+SIL-194b,Bankrupt,Naputo,Purdoy / Bankaruta,Naputo,Naputo / Lugi,Lugi,SIL_245,147
+SIL-195,Market,Tyangge,Tyangge / Tabo-an,Tindahan,Merkado,Merkado,SIL_245,147
+SIL-196,Wages,Suholan,Suhol,Suhol,Suhol,Sweldo,SIL_245,147
+SIL-197,Big store,Dako nga tindahan,Dakong tindahan,Dako nga tindahan,Dako nga tindahan / Basar,Basar / Comprahan,SIL_245,147
+SIL-198,Ampalaya,Margoso,Paliya,Margoso,Mariguso,Amargoso,SIL_245,147
+SIL-199,Longbeans,Byatong,Batong,Balatong,Hantak,Latoy,SIL_245,147
+SIL-200,Beans,Bitsoylas,Batong,Balatong,Hantak,Latoy,SIL_245,147
+SIL-201,Cabbage,Repolyo,Repolyo,Repolyo,Repolyo,Repolyo,SIL_245,147
+SIL-202a,Cassava,Kabutho,Kamoteng kahoy,Balinghoy,Balanghoy / Bilanghoy,Balinghoy,SIL_245,147
+SIL-202b,Cassava,Kaluno,Kamoteng kahoy,Balinghoy,Balanghoy / Bilanghoy,Balinghoy,SIL_245,147
+SIL-203,Eggplant,Tawong,Talong,Talong,Tarong,Tarong,SIL_245,147
+SIL-204,Garlic,Ahos,Ahos,Ahos,Lasona,Bawang,SIL_245,147
+SIL-205,Ginger,Luy-a,Luy-a,Luy-a,Luy-a,Luy-a,SIL_245,147
+SIL-206,Mustard,Mustasa,Mustasa,Mustasa,Mustasa,Mustasa,SIL_245,147
+SIL-207,Onion,Sibuyas,Sibuyas,Sibuyas,Sibuyas,Sibuyas,SIL_245,147
+SIL-208,Pechay,Petsay,Petsay,Petsay,Petsay,Petsay,SIL_245,147
+SIL-209,Red pepper,Sili nga mapwa,Siling puwa,Katumbal,Hulabtog,Labuyo,SIL_245,147
+SIL-210,White squash,Byantyong,Balantiyong,Kalubay,Upo,Upo,SIL_245,148
+SIL-211,Sweet potato,Kamote,Kamote,Kamote,Kamote,Kamote,SIL_245,148
+SIL-212,Turmeric,Duwaw,Duwaw,Kalawag,Dulaw,Dulaw,SIL_245,148
+SIL-213,Atis,Atis,Atis,Atis,Atis,Atis,SIL_245,148
+SIL-214,Avocado,Abokado,Abokado,Abokado,Abokado,Abokado,SIL_245,148
+SIL-215,Banana,Saging,Saging,Saging,Saging,Saging,SIL_245,148
+SIL-216,Kalamansi,Lemonsito,Agredulce / Lemoncito,Suha,Kidya,Lemon,SIL_245,148
+SIL-217,Jackfruit,Nangka,Nangka,Nangka,Langka,Langka,SIL_245,148
+SIL-218,Lanzones,Lansones,Buwahan,Lansones,Bobowa,Lansones,SIL_245,148
+SIL-219,Mango,Mangga,Mangga,Paho,Mangga,Mangga,SIL_245,148
+SIL-220,Mangosteen,Manggostan,Manggostan,Manggostan,Manggostan,Manggostan,SIL_245,148
+SIL-221,Orange,Okban,Okban,Kahil,Okban / Dalanghita,Aranghita,SIL_245,148
+SIL-222,Papaya,Kapayas,Kapayas,Kapayas,Kapayas,Kapayas,SIL_245,148
+SIL-223,Pineapple,Pinya,Pinya,Pinya,Pinya,Pinya,SIL_245,148
+SIL-224,Pomelo,Bung-on,Buongon,Kabugaw,Aslom,Kuliban,SIL_245,148
+SIL-225,Squash (yellow),Kalbasa,Kalbasa,Kalabasa,Karubasa,Karabasa,SIL_245,148
+SIL-226,Beef,Karneng baka,Karneng baka,Karne sang baka,Karne nga baka,Karne na baka,SIL_245,148
+SIL-227,Chicken,Manok,Manok,Manok,Manok,Manok,SIL_245,148
+SIL-228,Crab,Kasag,Alimango / Lambay,Alimango,Alimango / Masag,Alimango,SIL_245,148
+SIL-229a,Dried fish,Bwad,Buwad,Uga,Bulad / Ginamos,Bulad / Pakas,SIL_245,148
+SIL-229b,Dried fish,Uga,Buwad,Uga,Bulad / Ginamos,Bulad / Pakas,SIL_245,148
+SIL-230a,Lobster,Banagan,Banagan,Lukon,Lukon / Sisi,Lukon,SIL_245,148
+SIL-230b,Lobster,Pitik-tando,Banagan,Lukon,Lukon / Sisi,Lukon,SIL_245,148
+SIL-231,Shallow water,Mabaw,Mabaw,Manabaw,Hababaw,Hamabaw,SIL_245,148
+SIL-232,Shell fish,Kinhason,Kinhason,Pakinhason,Pangtion,Tagunhason,SIL_245,148
+SIL-233,Shrimps,Pasayan,Pasayan,Pasayan,Pasayan,Pasayan,SIL_245,148
+SIL-234,Squid,Nukos,Nukos,Lukos,Nuos,Lokos / Pusit,SIL_245,148
+SIL-235,Turtle,Pawikan,Bao,Bao,Bao,Bao,SIL_245,148
+SIL-236,Coffee,Kape,Kape,Kape,Kape,Cafe,SIL_245,149
+SIL-237,Tea,Tsa,Tsa,Tsa,Simenti,Tsaa,SIL_245,149
+SIL-238,Milk,Gatas,Gatas,Gatas,Gatas,Gatas,SIL_245,149
+SIL-239,I,Ako,Ako,Ako,Ako,Ako,SIL_245,149
+SIL-240,You,Ikaw,Ikaw,Ikaw,Ikaw,Ikaw,SIL_245,149
+SIL-241,He/She/It,Sya,Siya,Siya,Hiya,Siya,SIL_245,149
+SIL-242,We (exc.),Kami,Kami,Kami,Kami,Kami,SIL_245,149
+SIL-243,We(inc. dual),Kita,Kita,Kita,Kita,Kita,SIL_245,149
+SIL-244,We(inc. plural),Kita,Kita,Kita,Kita,Kita,SIL_245,149
+SIL-245,You (plural),Kamo,Kamo,Kamo,Kamo,Kamo,SIL_245,149
+ADD-001,Accompany,Updi,Ubani / Kuyugi,Updi,Updi,Karaupod,Additional_200,160
+ADD-002,Again,Na lat,Usab,Liwat,Utro,Otro,Additional_200,160
+ADD-003,Also,Lat,Pod,Subong man,Liwat,Amo man,Additional_200,160
+ADD-004,Always,Pirmi,Kanunay,Pirmi,Permila,Permila,Additional_200,160
+ADD-005,Anger,Akig,Kasuko,Akig,Kasinahun,Kaurit,Additional_200,160
+ADD-006,Angry,Nangakig,Nasuko,Nangakig,Nasisina,Urit,Additional_200,160
+ADD-007,Armpit,Ilok,Ilok,Ilok,Irok,Irok,Additional_200,160
+ADD-008,Basket,Basket,Bukag,Alat,Gubong,Basket,Additional_200,160
+ADD-009,Beach,Baybayon,Baybayon,Baybay,Baybayon,Baybayon,Additional_200,160
+ADD-010,Beautiful,Gwapa,Guapa / Maanyag,Gwapa,Mahusay,Matahum,Additional_200,160
+ADD-011,Because,Tungod,Tungod,Tungod,Tungod,Tungod / Dahil,Additional_200,160
+ADD-012,Bed,Katre,Katre,Katre,Katre,Katre,Additional_200,160
+ADD-013,Bee,Buyog,Buyog,Buyog,Buyog,Buyog,Additional_200,160
+ADD-014,Big basket,Iyat,Dakong bukag,Dako nga alat,Gubong,Kaing,Additional_200,160
+ADD-015,Bitter,Pait,Pait,Mapait,Mapait,Mapait,Additional_200,160
+ADD-016,Bland,Way lami,Way lami,Malas-ay,Matabang,Matab-ang,Additional_200,160
+ADD-017,Blanket,Haboy,Habol,Habol,Taplak,Habol,Additional_200,160
+ADD-018,Blend,Sagol,Sagol,Samo,Halo,Halo,Additional_200,160
+ADD-019,Blind,Buta,Buta,Bulag,Buta,Buta,Additional_200,160
+ADD-020,Blue,Blue,Asul,Asul,Asul,Asul,Additional_200,160
+ADD-021a,Boastful,Bwa-on,Hambogero,Hadog,Hambog,Hambog,Additional_200,160
+ADD-021b,Boastful,Garabon,Hambogero,Hadog,Hambog,Hambog,Additional_200,160
+ADD-022,Booger,Ngangha,Kugmo,Pung-it,Nguhog,Pung-it,Additional_200,160
+ADD-023,Book,Libro,Libro,Libro,Libro,Libro,Additional_200,160
+ADD-024,Boy,Lyaki,Laki,Lalaki,Lalaki,Lalaki,Additional_200,160
+ADD-025,Brag,Namuwa,Hambog,Palasugid,Parayaw,Yawyaw,Additional_200,160
+ADD-026,Breakfast,Painit,Pamahaw,Pamahaw,Pamahaw,Pamahaw,Additional_200,160
+ADD-027,Breath,Ginhawa,Ginhawa,Ginhawa,Ginhawa,Ginhawa,Additional_200,160
+ADD-028,Bright,Pawa,Hayag,Masanag,Mapawa,Mapawa,Additional_200,160
+ADD-029,But,Pero,Apan,Pero,Pero,Pero,Additional_200,160
+ADD-030,Butt,Pyu,Samput,Buli,Pugtot,Bubut,Additional_200,160
+ADD-031,Carabao,Karabaw,Kabaw,Karabaw,Karabaw,Karabaw,Additional_200,160
+ADD-032,Ceiling,Pisame,Kisame,Kisame,Alkoba,Kisame,Additional_200,160
+ADD-033,Centipede,Uhipan,Uhipan,Talimbabaga,Olalahipan,Ulahipan,Additional_200,161
+ADD-034,Chaotic,Samok,Samok,Gamo,Masamok,Masamok,Additional_200,161
+ADD-035,Charcoal,Uling,Uling,Uling,Uring,Uring,Additional_200,161
+ADD-036,Chase,Apas,Gukod,Apas,Lanat,Gukod,Additional_200,161
+ADD-037,Clean,Limpyo,Limpyo,Limpyo,Limpyo,Limpyo / Linis,Additional_200,161
+ADD-038,Clear,Klaro,Klaro / Tin-aw,Masanag,Claro,Klarado,Additional_200,161
+ADD-039,Close,Sira,Sira,Sira,Sira / Sirrado,Sirado,Additional_200,161
+ADD-040a,Coconut husk,Lampaso,Lampaso,Bunot,Lampaso / Bunot,Kuskos,Additional_200,161
+ADD-040b,Coconut husk,Bunot,Lampaso,Bunot,Lampaso / Bunot,Kuskos,Additional_200,161
+ADD-041,Coconut shell,Baguy,Bagul,Paya,Bagul / Baguy,Paya,Additional_200,161
+ADD-042,Colds,Sip-on,Sip-on,Sip-on,Sip-on,Sip-on,Additional_200,161
+ADD-043,Cow,Baka,Baka,Baka,Baka,Baka,Additional_200,161
+ADD-044,Cup,Tasa,Tasa,Tasa,Kalduhan,Tasa,Additional_200,161
+ADD-045,Curtain,Kurtina,Kurtina,Kurtina,Kurtina,Kurtina,Additional_200,161
+ADD-046,Dance,Sayaw,Sayaw,Sa-ot,Sayaw,Sayaw,Additional_200,161
+ADD-047,Daughter-inlaw,Umagad nga babaye,Umagad nga babaye,Umagad nga babaye,Umagad,Umagad na babaye,Additional_200,161
+ADD-048,Deaf,Bungoy,Bungol,Bungol,Bungol,Bungol,Additional_200,161
+ADD-049,Different,Iban,Lahi,Iban,Iba,Iba,Additional_200,161
+ADD-050,Difficult,Biro,Lisod,Mabudlay,Makuri,Malisud,Additional_200,161
+ADD-051,Dinner,Panihapon,Panihapon,Panyapon,Panihapon / Pangiklop,Panigab-i,Additional_200,161
+ADD-052,Dipper,Kabo,Kabo,Kabo,Kabo,Tabo,Additional_200,161
+ADD-053,Dirtied face,Tap-ingon,Nagkaimat,Tap-ingon,Mahugaw nga kahimo,Maati na bayhon,Additional_200,161
+ADD-054a,Door,Pwerta,Pultahan,Pwertahan,Porta / Purtahan,Pwertahan,Additional_200,161
+ADD-054b,Door,Pwertahan,Pultahan,Pwertahan,Porta / Purtahan,Pwertahan,Additional_200,161
+ADD-055,Drag,Guyod,Guroy,Guyod,Danas,Danason,Additional_200,161
+ADD-056,Dress,Dagum,Sinina,Bayo,Bado,Bado / Yamit,Additional_200,161
+ADD-057,Earwax,Atuli,Atuli,Atutuli,Kulali,Tuli,Additional_200,161
+ADD-058,Easy,Sayon,Sayon,Mahapos,Masayon,Masayon,Additional_200,161
+ADD-059,Eldest brother,Kamagwangan nga utod nga lyaki,Kamagulangang igsoong lalaki,Kamagulangan nga utod nga lalaki,Suhag nga lalaki,Subang na lalaki,Additional_200,162
+ADD-060,Eldest sister,Kamagwangan nga utod nga babaye,Kamagulangang igsoong babaye,Kamagulangan nga utod nga babaye,Suhag nga babaye,Subang na babaye,Additional_200,162
+ADD-061,Eleven,Onse,Napug-usa,Pulo kag isa,Once,Onsi,Additional_200,162
+ADD-062,Eyelash,Pilok,Pilok,Amimilok,Piruk,Piruk,Additional_200,162
+ADD-063,Faith,Pagtuo,Pagtuo,Pagtuo,Pagtuo,Pagtuod,Additional_200,162
+ADD-064,Fast,Kusog,Kusog / Paspas,Dasig,Malaksi,Madagmit,Additional_200,162
+ADD-065,Father (Address),Tata,Papa,Tatay,Tatay,Tatay,Additional_200,162
+ADD-066,Faucet,Gripo,Gripo,Gripo,Gripo,Gripo,Additional_200,162
+ADD-067a,Feel,Gibati,Mabati,Batyag,Pagbati,Batyag,Additional_200,162
+ADD-067b,Feel,Gibatyag,Mabati,Batyag,Pagbati,Batyag,Additional_200,162
+ADD-068,Fence,Kuray,Kural,Kudal,Alad,Kudal,Additional_200,162
+ADD-069,Fetch water,Aguada,Sag-ob,Aguada,Alog,Mag-alog,Additional_200,162
+ADD-070a,Fiancé,Banhonon,Pamanhonon,Pamanahon,Konsoylo,Katrato,Additional_200,162
+ADD-070b,Fiancé,Pamanhunon,Pamanhonon,Pamanahon,Konsoylo,Katrato,Additional_200,162
+ADD-071,Fifty cents,Salapi,Singkwenta sentabos,Salapi,Sinkwenta sentabos,Sinkwenta / Sentabos,Additional_200,162
+ADD-072,Fishing net,Pukot,Baling,Pukot,Pukot,Pukot,Additional_200,162
+ADD-073,Floor,Sawog,Sawog,Salog,Salog,Salog,Additional_200,162
+ADD-074a,Foam,Foam,Espongha,Kutson,Kutson,Kutson,Additional_200,162
+ADD-074b,Foam,Kutson,Espongha,Kutson,Kutson,Kutson,Additional_200,162
+ADD-075,Foolish,Burong,Buang,Tunto,Tuyaw / Linurong,Buang,Additional_200,162
+ADD-076,Fork,Tinidor,Tinidor,Tinidor,Tinidor,Tinidor,Additional_200,162
+ADD-077,Fragrant,Humot,Humot,Humot,Hamot,Humot,Additional_200,162
+ADD-078,Fresh,Lab-as,Lab-as,Lab-as,Lab-as / Presko,Presko,Additional_200,162
+ADD-079,Girl,Babaye,Babaye,Babaye,Babaye,Babaye,Additional_200,162
+ADD-080,Green,Berde,Berde,Berde,Berde,Berde,Additional_200,162
+ADD-081,Happiness,Kalipay,Kalipay,Kalipay,Kalipayan,Kalipayan,Additional_200,162
+ADD-082,Happy,Malipayon,Malipayon,Malipayon,Malipayon / Malipay,Malipay,Additional_200,163
+ADD-083a,Hard,Tig-a,Gahi,Matig-a,Matig-a,Matig-a,Additional_200,163
+ADD-083b,Hard,Matig-a,Gahi,Matig-a,Matig-a,Matig-a,Additional_200,163
+ADD-084,Here,Dinhi,Dinhi,Diri,Dinhi,Didi,Additional_200,163
+ADD-085,Hike,Lakat,Baklay,Lakat,Lakat / Baktas,Lakat,Additional_200,163
+ADD-086,Honest,Matuod,Matinudanon,Indi butigon,Tangkod,Matuod,Additional_200,163
+ADD-087,Humble,Buotan,Mapaubsanon,But-anan,Mapainubsanon,Mapainubuson,Additional_200,163
+ADD-088a,Hungry,Gutom,Gutom,Gutom,Gutom,Gutom,Additional_200,163
+ADD-088b,Hungry,Lunos,Gutom,Gutom,Gutom,Gutom,Additional_200,163
+ADD-089,Iron,Plantsa,Plantsa,Plantsa,Plantsa,Plantsa,Additional_200,163
+ADD-090,Iron clothes,Mangutaw,Mangutaw / Mamalantsa,Magapamalantsa,Magplantsa,Magplantsa,Additional_200,163
+ADD-091,Island,Isla,Isla / Pulo / Pu,Isla,Isla,Isla,Additional_200,163
+ADD-092,Kind,Maluluy-on,Manggiluyon,Maluluy-on,Buotan,Mabuot,Additional_200,163
+ADD-093,Know (learn),Antigo,Kahibalo,Nakabalo,Hibaro,Aram,Additional_200,163
+ADD-094,Know(a person),Nakakilya,Kaila,Nakakilala,Pagkilala,Makilala,Additional_200,163
+ADD-095,Know(a place),Nakatuytoy,Nakatultol,Nakatultol,Pakatultol / Maaram ngadto,Maaram pakadto,Additional_200,163
+ADD-096,Lazy,Tamaran,Tapulan,Matamad,Hudya,Tamad,Additional_200,163
+ADD-097a,Liar,Bwa-on,Bakakon,Butigon,Buwa-on,Buwa-on,Additional_200,163
+ADD-097b,Liar,Tingko,Bakakon,Butigon,Buwa-on,Buwa-on,Additional_200,163
+ADD-098,Light (weight),Magaan,Gaan,Mamag-an,Magaan,Magaan,Additional_200,163
+ADD-099a,Lips,Ngabil,Ngabil,Bibig,Im-im,Bibig / Ngudoy,Additional_200,163
+ADD-099b,Lips,Ngawi,Ngabil,Bibig,Im-im,Bibig / Ngudoy,Additional_200,163
+ADD-100,Loneliness,Mamingawon,Kamingaw,Mamingaw,Kamingaw / Mamingawon,Kamonouan / Kamingawan,Additional_200,163
+ADD-101,Lunch,Paniudto,Paniudto,Panyaga,Paniudto,Pang-alas dose,Additional_200,163
+ADD-102,Me,Ako,Ako,Ako,Ako,Ako,Additional_200,163
+ADD-103,Medicine,Byong,Tambal,Bulong,Bulong,Bulong,Additional_200,163
+ADD-104,Midnight,Tunganggab-i,Tungang gabii,Tunganggab-i,Katutnga,Tunganggab-i,Additional_200,164
+ADD-105,Mine,Akon,Akoa,Akon,Akon,Akon,Additional_200,164
+ADD-106,Mirror,Espiho,Salamin,Espiyo,Ispiho,Ispiho,Additional_200,164
+ADD-107,Money,Kwarta,Salapi,Kwarta,Kwarta,Kwarta,Additional_200,164
+ADD-108,Month,Buwan,Buwan,Bulan,Bulan,Bulan,Additional_200,164
+ADD-109,Mosquito net,Moskitero,Moskitero,Moskitero,Moskitero,Moskitero,Additional_200,164
+ADD-110,Mother (address),Mama,Mama,Nanay,Nanay,Nanay / Mamay,Additional_200,164
+ADD-111,Mountain,Bukid,Bukid,Bukid,Bukid,Bukid,Additional_200,164
+ADD-112a,Move,Irog,Irog,Isdog,Dus-og,Duso / Hiwag,Additional_200,164
+ADD-112b,Move,Sibog,Irog,Isdog,Dus-og,Duso / Hiwag,Additional_200,164
+ADD-113,Murky,Lubog,Lubog,Lubog,Dalumdom,Madalumdom,Additional_200,164
+ADD-114,My,Akon,Akong,Akon,Akon,Akon,Additional_200,164
+ADD-115,Niece,Pagumangkon nga babaye,Pagumangkong babaye,Hinablos nga babaye,Umankon,Sobrena,Additional_200,164
+ADD-116,Now,Sara,Karon,Subong,Yana,Yana / Niyan,Additional_200,164
+ADD-117,Older brother (address),Manong,Manoy,Manong,Mano,Manoy,Additional_200,164
+ADD-118,Older Sister (address),Manang,Manang,Manang,Mana,Manay,Additional_200,164
+ADD-119,One peso,Pisos,Piso,Pesos,Piso,Piso,Additional_200,164
+ADD-120,Our,Amon,Amo,Amon,Amon,Amon,Additional_200,164
+ADD-121,Peaceful,Malinawon,Malinawon,Malinong,Murayaw,Mapuyo,Additional_200,164
+ADD-122,Piglet,Baktin,Baktin,Idik,Pasi,Orig,Additional_200,164
+ADD-123,Pillow,Unlan,Unlan,Ulonan,Ulonan,Ulonan,Additional_200,164
+ADD-124,Pimple,Punggod,Bugas,Punggod,Punggod,Punggod,Additional_200,164
+ADD-125,Pitcher,Pitsil,Pitsil,Pilsil,Pitsil,Pitsil,Additional_200,164
+ADD-126,Plate,Pinggan,Plato / Bahawan,Pinggan,Plato,Plato,Additional_200,164
+ADD-127a,Platter,Bandihado,Bandihado,Bandihado,Bandihado / Platiyo,Bandihado,Additional_200,164
+ADD-127b,Platter,Bahir,Bandihado,Bandihado,Bandihado / Platiyo,Bandihado,Additional_200,164
+ADD-128,Play,Hampang,Dula,Hampang,Uyag,Kanam,Additional_200,164
+ADD-129,Post,Haligi,Haligi / Poste,Haligi,Harigi / Poste,Poste,Additional_200,165
+ADD-130,Pot,Kun,Kun,Kulon,Daba,Kulon,Additional_200,165
+ADD-131,Potato,Patatas,Patatas,Patatas,Patatas,Patatas,Additional_200,165
+ADD-132,Poverty,Kakabus,Kakabus / Kapobre,Kaimolon,Kakablasan,Kapobrehon / Kawarad-on,Additional_200,165
+ADD-133,Pubic hair,Buyboy,Bulbol,Bulbol,Bulbol,Bulbol,Additional_200,165
+ADD-134,Pull,Bira,Bira,Butong,Butong,Butong / Bugnot,Additional_200,165
+ADD-135,Puppy,Itoy,Itoy,Tutoy,Tiyo,Totoy,Additional_200,165
+ADD-136,Push,Duso,Duot,Duso,Duso,Duso,Additional_200,165
+ADD-137,Rag,Trapo,Trapo,Trapo,Trapo,Trapo,Additional_200,165
+ADD-138,Right (correct),Sakto,Husto,Iksakto,Iksakto / Tama,Tama,Additional_200,165
+ADD-139,River,Suba,Sapa,Suba,Salog,Suba,Additional_200,165
+ADD-140,Room,Kwarto,Lawak,Kwarto,Kwarto / Sulod,Kwarto,Additional_200,165
+ADD-141,Rough,Sapnot,Hait / Gansalgansal,Masapnot,Masapnot / Sapara,Masapra,Additional_200,165
+ADD-142,Sad,Naguol,Magul-anon,Masubo,Mabiduon / Masamdong,Mamingaw,Additional_200,165
+ADD-143,Salty,Maat,Parat,Maasin,Maasin,Maarat,Additional_200,165
+ADD-144,Saucer,Platito,Platito,Platito,Platiyo,Platito,Additional_200,165
+ADD-145,Scalp,Baguybaguy,Bagul-bagul,Bagol,Kulit,Buha / Panit,Additional_200,165
+ADD-146,Sea cucumber,Byat,Bat,Balat,Balat,Balat,Additional_200,165
+ADD-147a,Shout,Syagit,Syagit,Singgit,Guliat / Kurahab,Siyak,Additional_200,165
+ADD-147b,Shout,Singgit,Syagit,Singgit,Guliat / Kurahab,Siyak,Additional_200,165
+ADD-148a,Shrink,Kyurot,ku,Nagkupos,Kuro,Kuro,Additional_200,165
+ADD-148b,Shrink,Kyutot,ku,Nagkupos,Kuro,Kuro,Additional_200,165
+ADD-149,Similar,Subong,Agid-agid,Puroparehas,Pareho,Pareho,Additional_200,165
+ADD-150,Sing,Kanta,Kanta,Kanta,Kanta,Kanta,Additional_200,165
+ADD-151a,Slept,Nakatyug,Natulog,Nagtulog,Kangaturog,Nakakaturog,Additional_200,165
+ADD-151b,Slept,Napislok,Natulog,Nagtulog,Kangaturog,Nakakaturog,Additional_200,165
+ADD-151c,Slept,Natuslok,Natulog,Nagtulog,Kangaturog,Nakakaturog,Additional_200,165
+ADD-152,Slow,Mahinay,Hinay,Mahinay,Mahinay,Mahinay,Additional_200,165
+ADD-153,Smelly,Baho,Baho,Mabaho,Namamarag,Mabaho,Additional_200,165
+ADD-154a,Smooth,Mahamis,Hapsay,Matapan / Mapino,Mahamis,Madanlog,Additional_200,165
+ADD-154b,Smooth,Masinaw,Hapsay,Matapan / Mapino,Mahamis,Madanlog,Additional_200,165
+ADD-155,So,Ta-man,Por-eso,Gani,Sanglit,Saka,Additional_200,166
+ADD-156,Soap,Sabon,Sabon,Habon,Sabon,Sabon / Habon,Additional_200,166
+ADD-157,Soft,Humok,Humok,Mahumok,Mahumok,Mayumok,Additional_200,166
+ADD-158,Soul/spirit,Kyag,Kalag,Kalag,Kalag,Kalag,Additional_200,166
+ADD-159,Son-inlaw,Umagad nga lyaki,Umagad nga laki,Umagad nga lalaki,Umagad nga lalaki,Umagad na lalaki,Additional_200,166
+ADD-160,Soy sauce,Patis,Patis,Patis,Toyo,Tawyo,Additional_200,166
+ADD-161,Spank,Bunay,Hapak,Bunal,Lamba,Taplong,Additional_200,166
+ADD-162,Spear,Bangkaw,Bangkaw,Bangkaw,Bankaw,Bangkaw,Additional_200,166
+ADD-163,Stick (adhere),Kapot,Pilit,Pilit,Dukot,Pilit,Additional_200,166
+ADD-164,Stop,Urong,Hunong,Untat,Ukoy,Udong,Additional_200,166
+ADD-165,Swallow,Tyon,Tulon,Tulon,Tulon,Tulon,Additional_200,166
+ADD-166,Sweat,Balhas,Singot,Balhas,Balhas,Barbas,Additional_200,166
+ADD-167,Sweet,Ta-mis,Tam-is,Tam-is,Matam-is,Matam-is,Additional_200,166
+ADD-168,Tall,Taas,Taas,Taas,Hataas,Hataas,Additional_200,166
+ADD-169,Teach,Tudlo,Tudlo,Tudlo,tutdo,Tukdo,Additional_200,166
+ADD-170,Their,Ila,Ila,Ila,Ira,Sinda,Additional_200,166
+ADD-171a,There,Didto,Didto,Didto,Didto,Didto,Additional_200,166
+ADD-171b,There,Ngadto,Didto,Didto,Didto,Didto,Additional_200,166
+ADD-172,Thigh,Paa,Paa,Paa,Paa,Paa,Additional_200,166
+ADD-173,Thin (person),Daut,Daut,Maniwang,Magasa,Maniwang,Additional_200,166
+ADD-174,Time,Oras,Oras,Oras,Oras,Oras,Additional_200,166
+ADD-175,Tired,Gibudlay,Gikapoy,Napaol,Kapoy,Kapoy,Additional_200,166
+ADD-176,Today,Sara,Karong adlawa,Subong,Yana,Yana / Niyan,Additional_200,166
+ADD-177,Tomato,Kamatis,Kamatis,Kamatis,Kamatis,Kamatis,Additional_200,166
+ADD-178,Toy,Hampangan,Duwaan,Hampanganan,Uyagan,Kanaman,Additional_200,166
+ADD-179,Tree,Kahoy,Kahoy,Kahoy,Kahoy,Kahoy,Additional_200,166
+ADD-180,Twelve,Dose,Napug-duha,Pulo kag duha,Dosi,Dosi,Additional_200,166
+ADD-181,Ugly,Myaot,Laksot,Malaw-ay,Maraot,Maraot,Additional_200,166
+ADD-182,Viand,Su-dan,Sud-an,Sud-an,Sura,Sura,Additional_200,166
+ADD-183,Vinegar,Langgaw,Suka,Langgaw,Suoy,Suka,Additional_200,166
+ADD-184,Victory,Kadaugan,Kadaugan,Kadalag-an,Pagdaragan,Panggana,Additional_200,166
+ADD-185,Wall,Dingding,Bungbong,Dingding,Bong-bong,Dingding,Additional_200,166
+ADD-186,Wakeup,Pagmata,Pagmata,Pagmata,Pagmata,Pagmata,Additional_200,167
+ADD-187,Wash clothes,Mamunak,Manlaba,Manglaba,Panlaba,Paglaba,Additional_200,167
+ADD-188,Wash plates,Manghugas,Manghugas,Manghugas,Panhugas,Maghugas,Additional_200,167
+ADD-189,Wealth,Kabutangan,Kayamanan,Manggad,Karikuhan,Kayamanan,Additional_200,167
+ADD-190,Week,Semana,Semana,Semana,Semana,Semana,Additional_200,167
+ADD-191a,Whatever,Aber nano,Kung unsa man gani,Bisan ano,Konano pa man,Kon nano man,Additional_200,167
+ADD-191b,Whatever,Bisan nano,Kung unsa man gani,Bisan ano,Konano pa man,Kon nano man,Additional_200,167
+ADD-192a,Whoever,Aber sin-o,Kung kinsa man gani,Bisan sin-o,Bisan hino,Kon sin-o man,Additional_200,167
+ADD-192b,Whoever,Bisan sin-o,Kung kinsa man gani,Bisan sin-o,Bisan hino,Kon sin-o man,Additional_200,167
+ADD-193,Whose,Kalin-o,Kang kinsa,Kay sin-o,Kan kanay,Kanay,Additional_200,167
+ADD-194,Why,Ngaa,Ngano,Ngaa,Kay ano,Kay nano,Additional_200,167
+ADD-195,Window,Bintana,Bintana,Bintana,Bintana,Bintana,Additional_200,167
+ADD-196,Wrong,Sayop,Sayop,Sala,Sayop,Sala,Additional_200,167
+ADD-197,Yarn,Londres,Hilo,Lubid,Lubid,Bola-bola,Additional_200,167
+ADD-198,Youngest child,Kamanghuran,Kamanghuran,Kamanghuran,Puto,Puto,Additional_200,167
+ADD-199,Your,Imo,Imo,Imo,Imo,Imo,Additional_200,167
+ADD-200,Yours,Imo,Imoha,Imo,Imo / Iyo,Imo / Iyo,Additional_200,167
