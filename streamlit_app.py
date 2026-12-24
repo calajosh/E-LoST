@@ -1,14 +1,13 @@
 # E-LoST - Escala Location-Sensitive Translator
 # Never lost in translation.
 # Special Problem project
-# data/ = CSV source of truth, sources/ = PDF docs only
+# data/ = CSV source of truth
 
 import csv, re, unicodedata
 from pathlib import Path
 import streamlit as st
-from streamlit_js_eval import get_geolocation  # browser GPS
+from streamlit_js_eval import get_geolocation
 
-# --- file loading ---
 def data_path(name):
     here = Path(__file__).resolve().parent
     for p in [here / "data" / name, here / name, Path.cwd() / "data" / name]:
@@ -34,9 +33,8 @@ FILES = {
     "baran23": "linawis_amini_features_baran2023.csv",
     "baran24": "linawis_amo_lat_features_baran2024.csv",
 }
+BANTAYAN_ZIP = {"6052": "Bantayan", "6053": "Madridejos", "6047": "Santa Fe"}
 
-# --- text matching ---
-# normalize only, CSV spelling dili usbon
 def norm(s):
     s = unicodedata.normalize("NFKD", (s or "").lower().strip())
     s = "".join(c for c in s if not unicodedata.combining(c))
@@ -46,7 +44,6 @@ def norm(s):
 def clean_word(w):
     return w.strip().lower().strip("?.,!;:")
 
-# --- load data ---
 @st.cache_data
 def load_all():
     d = {k: load_csv(v) for k, v in FILES.items()}
@@ -63,19 +60,23 @@ def load_all():
             markers.add(norm(v))
     return d, layague, markers
 
-# --- location logic ---
-def is_bantayan(lat, lon):
+def resolve_location(lat, lon, override, zip_code):
+    if override in ("Bantayan", "Cebu"):
+        return override, "Manual switch"
+    if zip_code in BANTAYAN_ZIP:
+        return "Bantayan", f"ZIP {zip_code} · {BANTAYAN_ZIP[zip_code]}"
+    if zip_code.isdigit() and len(zip_code) == 4:
+        return "Cebu", f"ZIP {zip_code} · Outside Bantayan Island"
     try:
-        lat, lon = float(lat), float(lon)
+        lat_f, lon_f = float(lat), float(lon)
     except ValueError:
-        return None
-    return "Bantayan" if 11.10 <= lat <= 11.30 and 123.60 <= lon <= 123.95 else "Cebu"
+        return None, "Invalid lat / long"
+    mode = "Bantayan" if 11.10 <= lat_f <= 11.30 and 123.60 <= lon_f <= 123.95 else "Cebu"
+    return mode, f"({lat}, {lon})"
 
 def detect(text, markers):
     return [norm(clean_word(w)) for w in text.split() if norm(clean_word(w)) in markers]
 
-# --- translation logic ---
-# Carabio main -> supplement -> [word]
 def translate_word(word, location, direction, d, layague):
     w = norm(clean_word(word))
     for r in d["carabio"]:
@@ -98,110 +99,207 @@ def translate_word(word, location, direction, d, layague):
                 return r["text"], "Wolff (1972)"
     return None, None
 
-# --- UI ---
-# cyan blue + dark charcoal, mobile first
+def spread(items, count):
+    if len(items) <= count:
+        return items
+    step = len(items) / count
+    return [items[int(i * step)] for i in range(count)]
+
+def get_word_examples(d, location, direction, count=9):
+    field = "english" if direction == "English → Dialect" else (
+        "bantayanon" if location == "Bantayan" else "cebuano")
+    words, seen = [], set()
+    for r in d["carabio"]:
+        w = (r.get(field) or "").strip()
+        if w and " " not in w and len(w) > 2 and w.isalpha() and norm(w) not in seen:
+            seen.add(norm(w))
+            words.append(w)
+    return spread(words, count)
+
+# 6 sample sentences only, with attribution in UI
+def get_story_examples(d, location, direction, count=6):
+    if location != "Bantayan":
+        return []
+    field = "english_translation" if direction == "English → Dialect" else "bantayanon_sentence"
+    sents, seen = [], set()
+    for r in d["stories"]:
+        s = (r.get(field) or "").strip()
+        if s and 2 <= len(s.split()) <= 7 and len(s) <= 60 and norm(s) not in seen:
+            seen.add(norm(s))
+            sents.append(s)
+    return spread(sents, count)
+
+def theme_css(mode):
+    light = """
+      color-scheme:light;
+      --bg:linear-gradient(180deg,#e0f7ff 0%,#ffffff 38%);
+      --text:#0f172a; --muted:#475569; --title:#082f49; --name:#334155;
+      --card:#ffffff; --border:#bae6fd; --pill-bg:#e0f7ff; --pill-text:#075985;
+      --pill-small:#0369a1; --input:#ffffff; --expander:rgba(255,255,255,.92);
+    """
+    night = """
+      color-scheme:dark;
+      --bg:linear-gradient(180deg,#082f49 0%,#0f172a 45%);
+      --text:#e2e8f0; --muted:#cbd5e1; --title:#f0f9ff; --name:#cbd5e1;
+      --card:#1e293b; --border:#0369a1; --pill-bg:#0c4a6e; --pill-text:#e0f2fe;
+      --pill-small:#7dd3fc; --input:#1e293b; --expander:rgba(30,41,59,.95);
+    """
+    if mode == "Light":
+        return f":root {{ {light} }}"
+    if mode == "Night":
+        return f":root {{ {night} }}"
+    return f":root {{ {light} }} @media (prefers-color-scheme: dark) {{ :root {{ {night} }} }}"
+
+def cb_swap():
+    st.session_state.direction = (
+        "English → Dialect" if st.session_state.direction == "Dialect → English"
+        else "Dialect → English"
+    )
+    st.session_state.input_text = st.session_state.get("last_result", "")
+    st.session_state.last_result = ""
+
+def cb_example(word):
+    st.session_state.input_text = word
+    st.session_state.last_result = ""
+    st.session_state.auto_translate = True
+
+def cb_clear():
+    st.session_state.input_text = ""
+    st.session_state.last_result = ""
+
+def cb_detect():
+    st.session_state.detect = True
+    st.session_state.detect_done = False
+
 st.set_page_config(page_title="E-LoST", layout="centered")
-st.markdown("""
+for key, val in [("theme_mode", "Device"), ("lat", "11.20"), ("lon", "123.75"),
+                 ("override", "Use lat/long"), ("zip_code", ""), ("detect", True),
+                 ("detect_done", False), ("input_text", ""), ("direction", "Dialect → English"),
+                 ("last_result", ""), ("auto_translate", False)]:
+    if key not in st.session_state:
+        st.session_state[key] = val
+if st.session_state.theme_mode == "Follow device":
+    st.session_state.theme_mode = "Device"
+
+st.markdown(f"""
 <style>
-  .stApp { background: linear-gradient(180deg,#e0f7ff 0%,#ffffff 45%); }
-  .block-container { max-width:680px; padding:1.2rem 1rem 3rem; }
-  header[data-testid="stHeader"] { background:transparent; }
-  .elost-hero { text-align:center; padding:18px 8px 6px; }
-  .elost-logo { font-size:clamp(48px,14vw,72px); font-weight:900; letter-spacing:-2px; line-height:1; color:#2b2b2b; }
-  .elost-logo span { color:#00a9e0; }
-  .elost-name { font-size:clamp(16px,4.5vw,19px); font-weight:700; color:#2b2b2b; margin-top:10px; }
-  .elost-tag { color:#6b7280; font-size:14px; margin-top:4px; }
-  .elost-section { font-size:17px; font-weight:800; color:#2b2b2b; margin:22px 0 8px; }
-  .elost-pill { display:block; text-align:center; background:#e0f7ff; color:#075985; border:1px solid #7dd3fc;
-                padding:10px 14px; border-radius:14px; font-size:14px; font-weight:700; margin:12px 0 4px;
-                word-break:break-word; }
-  .elost-card { background:#fff; border:1px solid #bae6fd; border-radius:20px; padding:20px; margin:16px 0;
-                box-shadow:0 12px 32px rgba(0,169,224,.16); }
-  .elost-output { font-size:clamp(24px,7vw,30px); font-weight:800; color:#0284c7; word-wrap:break-word; line-height:1.25; }
-  .elost-meta { color:#4b5563; font-size:13px; margin-top:9px; line-height:1.5; }
-  div[data-testid="stButton"] button {
-    width:100%; min-height:52px; border-radius:14px; font-size:16px; font-weight:700; }
-  div[data-testid="stButton"] button[kind="primary"] {
-    background:#00a9e0; color:#fff; border:none; font-size:17px; font-weight:800;
-    box-shadow:0 10px 24px rgba(0,169,224,.30); }
-  div[data-testid="stButton"] button[kind="primary"]:hover { background:#0284c7; color:#fff; }
-  textarea, input { border-radius:14px !important; font-size:16px !important; }
-  textarea { border:1.5px solid #bae6fd !important; }
-  textarea:focus { border-color:#00a9e0 !important; box-shadow:0 0 0 3px rgba(0,169,224,.18) !important; }
-  div[data-testid="stRadio"] > div { gap:8px; flex-wrap:wrap; }
-  @media (max-width:640px) {
-    .block-container { padding:0.8rem 0.9rem 2.5rem; }
-    div[data-testid="stHorizontalBlock"] { flex-direction:row; gap:10px; }
-    .elost-card { padding:18px 16px; border-radius:18px; }
-  }
+  {theme_css(st.session_state.theme_mode)}
+  .stApp {{ background:var(--bg) !important; color:var(--text) !important; }}
+  .block-container {{ max-width:680px; padding:0.6rem 1rem 3rem; }}
+  header[data-testid="stHeader"] {{ background:transparent; }}
+  .stApp p, .stApp label, .stApp span, .stApp div,
+  [data-testid="stMarkdownContainer"] p, [data-testid="stWidgetLabel"] p,
+  [data-testid="stRadio"] label p, [data-testid="stCaptionContainer"] p,
+  [data-testid="stExpander"] summary p {{ color:var(--text) !important; }}
+  [data-testid="stCaptionContainer"] p {{ color:var(--muted) !important; }}
+  .elost-logo {{ font-size:34px; font-weight:900; letter-spacing:-1px; line-height:1; color:var(--title) !important; }}
+  .elost-logo span {{ color:#00a9e0 !important; }}
+  .elost-name {{ font-size:13px; font-weight:700; color:var(--name) !important; margin-top:4px; }}
+  .elost-tag {{ font-size:13px; color:var(--muted) !important; padding:6px 2px 8px; }}
+  .elost-help {{ font-size:13px; color:var(--muted) !important; padding:0 2px 10px; }}
+  .elost-pill {{ display:block; text-align:center; color:var(--pill-text) !important; border-radius:14px;
+    background:var(--pill-bg); border:1.5px solid #38bdf8; padding:9px 12px; font-size:14px; font-weight:800;
+    margin:4px 0 12px; word-break:break-word; }}
+  .elost-pill small {{ font-weight:600; color:var(--pill-small) !important; }}
+  .elost-card {{ background:var(--card); border:1px solid var(--border); border-left:6px solid #00a9e0; border-radius:18px;
+    padding:18px; margin:14px 0; box-shadow:0 12px 30px rgba(3,105,161,.14); }}
+  .elost-output {{ font-size:clamp(24px,6vw,30px); font-weight:900; color:#0284c7 !important; word-wrap:break-word; line-height:1.25; }}
+  .elost-meta, .elost-meta b {{ color:var(--muted) !important; font-size:13px; margin-top:8px; line-height:1.6; }}
+  .elost-footer {{ text-align:center; color:var(--muted) !important; font-size:12px; line-height:1.7;
+    margin-top:28px; padding-top:16px; border-top:1px solid var(--border); }}
+  .elost-footer b {{ color:var(--text) !important; }}
+  div[data-testid="stButton"] button {{ width:100%; min-height:48px; border-radius:14px; font-size:15px; font-weight:800; }}
+  div[data-testid="stButton"] button[kind="secondary"] {{ background:var(--card) !important; color:#0284c7 !important; border:1.5px solid #38bdf8; }}
+  div[data-testid="stButton"] button[kind="secondary"] p {{ color:#0284c7 !important; }}
+  div[data-testid="stButton"] button[kind="primary"] {{
+    background:linear-gradient(90deg,#0284c7,#00a9e0) !important; color:#fff !important; border:none; font-size:17px; min-height:54px;
+    box-shadow:0 10px 24px rgba(0,169,224,.30); }}
+  div[data-testid="stButton"] button[kind="primary"] p {{ color:#fff !important; }}
+  textarea, input {{ border-radius:14px !important; font-size:16px !important;
+    background:var(--input) !important; color:var(--text) !important; -webkit-text-fill-color:var(--text) !important; }}
+  textarea::placeholder, input::placeholder {{ color:var(--muted) !important; -webkit-text-fill-color:var(--muted) !important; opacity:1; }}
+  textarea {{ border:1.5px solid #38bdf8 !important; }}
+  div[data-testid="stRadio"] > div {{ gap:8px; flex-wrap:wrap; }}
+  div[data-testid="stExpander"] {{ background:var(--expander) !important; border:1px solid var(--border); border-radius:16px; margin-top:16px; }}
+  div[data-testid="stSegmentedControl"] button {{ min-height:36px; font-size:13px; font-weight:700; }}
+  @media (max-width:640px) {{ .block-container {{ padding:0.5rem 0.85rem 2.5rem; }} }}
 </style>
-<div class="elost-hero">
-  <div class="elost-logo">E-<span>LoST</span></div>
-  <div class="elost-name">Escala Location-Sensitive Translator</div>
-  <div class="elost-tag">Never lost in translation.</div>
-  <div class="elost-tag">Bantayanon ↔ English &nbsp;/&nbsp; Cebuano ↔ English</div>
-</div>
 """, unsafe_allow_html=True)
+
+c_logo, c_theme = st.columns([1.2, 1.8], vertical_alignment="center")
+with c_logo:
+    st.markdown('<div class="elost-logo">E-<span>LoST</span></div>'
+                '<div class="elost-name">Escala Location-Sensitive Translator</div>',
+                unsafe_allow_html=True)
+with c_theme:
+    st.segmented_control("Theme", ["Device", "Light", "Night"], key="theme_mode",
+                         label_visibility="collapsed")
+
+st.markdown('<div class="elost-tag">Never lost in translation.</div>'
+            '<div class="elost-help">1. Check location &nbsp; 2. Type a word &nbsp; 3. Tap Translate</div>',
+            unsafe_allow_html=True)
 
 d, layague, markers = load_all()
 missing = [FILES[k] for k, v in d.items() if not v]
 if missing:
     st.warning("Missing / empty: " + ", ".join(missing))
 
-# --- location ---
-st.markdown('<div class="elost-section">Location</div>', unsafe_allow_html=True)
-if "lat" not in st.session_state:
-    st.session_state.lat = "11.20"
-if "lon" not in st.session_state:
-    st.session_state.lon = "123.75"
-if "detect" not in st.session_state:
-    st.session_state.detect = False
-
-if st.button("Detect my location", use_container_width=True):
-    st.session_state.detect = True
-
-if st.session_state.detect:
+if st.session_state.detect and not st.session_state.detect_done:
     loc = get_geolocation()
     if loc and loc.get("coords"):
-        new_lat = str(round(loc["coords"]["latitude"], 6))
-        new_lon = str(round(loc["coords"]["longitude"], 6))
-        if new_lat != st.session_state.lat or new_lon != st.session_state.lon:
-            st.session_state.lat = new_lat
-            st.session_state.lon = new_lon
-            st.session_state.detect = False
-            st.rerun()
-    else:
-        st.caption("Allow location permission sa browser...")
+        st.session_state.lat = str(round(loc["coords"]["latitude"], 6))
+        st.session_state.lon = str(round(loc["coords"]["longitude"], 6))
+        st.session_state.detect = False
+        st.session_state.detect_done = True
+        st.rerun()
 
-c1, c2 = st.columns(2)
-lat = c1.text_input("Latitude", key="lat")
-lon = c2.text_input("Longitude", key="lon")
-location = is_bantayan(lat, lon)
-
-override = st.radio("Manual switch", ["Use lat/long", "Bantayan", "Cebu"], horizontal=True)
-if override != "Use lat/long":
-    location = override
+location, location_label = resolve_location(
+    st.session_state.lat, st.session_state.lon,
+    st.session_state.override, st.session_state.zip_code.strip()
+)
 
 if location:
-    mode_label = "Bantayan Island · Bantayanon" if location == "Bantayan" else "Cebu · Cebuano"
-    st.markdown(f'<div class="elost-pill">{mode_label}<br>({lat}, {lon})</div>', unsafe_allow_html=True)
+    plain = "You are in Bantayan Island · Bantayanon" if location == "Bantayan" else "You are in Cebu · Cebuano"
+    st.markdown(f'<div class="elost-pill">{plain}<br><small>{location_label} · wrong? open Settings below</small></div>', unsafe_allow_html=True)
 else:
-    st.warning("Enter valid lat / long.")
+    st.warning("Location not set. Open Settings below.")
 
-# --- input ---
-st.markdown('<div class="elost-section">Translate</div>', unsafe_allow_html=True)
-direction = st.radio("Direction", ["Dialect → English", "English → Dialect"], horizontal=True)
-text = st.text_area("Input", height=90, placeholder="Type word or phrase here...", label_visibility="collapsed")
+c_dir, c_swap = st.columns([3, 1])
+with c_dir:
+    direction = st.radio("I want to translate", ["Dialect → English", "English → Dialect"],
+                         key="direction", horizontal=True)
+with c_swap:
+    st.write("")
+    st.button("Swap", on_click=cb_swap, use_container_width=True)
 
-if st.button("Translate", type="primary", use_container_width=True):
-    if not location or not text.strip():
-        st.error("Set location and input first.")
+dialect_name = "Bantayanon" if location == "Bantayan" else "Cebuano"
+placeholder = f"Type {dialect_name} here..." if direction == "Dialect → English" else "Type English here..."
+text = st.text_area("Input", key="input_text", height=100, placeholder=placeholder, label_visibility="collapsed")
+
+c_clear, c_go = st.columns([1, 2])
+with c_clear:
+    st.button("Clear", on_click=cb_clear, use_container_width=True)
+with c_go:
+    go = st.button("Translate", type="primary", use_container_width=True)
+
+if st.session_state.auto_translate:
+    go = True
+    st.session_state.auto_translate = False
+
+if go:
+    if not location:
+        st.error("Set your location in Settings below first.")
+    elif not text.strip():
+        st.error("Type a word first, or tap an example below.")
     else:
         result, src = None, None
-        if location == "Bantayan" and direction == "Dialect → English":
+        if location == "Bantayan":
             for s in d["stories"]:
-                if norm(s.get("bantayanon_sentence")) == norm(text):
-                    result, src = s["english_translation"], "Carabio-Sexon (2007) Appendix E"
+                if direction == "Dialect → English" and norm(s.get("bantayanon_sentence")) == norm(text):
+                    result, src = s["english_translation"], "Carabio-Sexon (2007) stories"
+                    break
+                if direction == "English → Dialect" and norm(s.get("english_translation")) == norm(text):
+                    result, src = s["bantayanon_sentence"], "Carabio-Sexon (2007) stories"
                     break
         if not result:
             out, sources = [], set()
@@ -210,19 +308,62 @@ if st.button("Translate", type="primary", use_container_width=True):
                 out.append(t if t else f"[{clean_word(w)}]")
                 if s:
                     sources.add(s)
-            result, src = " ".join(out), ", ".join(sorted(sources)) or "No match in CSV"
+            result, src = " ".join(out), ", ".join(sorted(sources)) or "No match found"
+        st.session_state.last_result = "" if "[" in result else result
         hits = detect(text, markers) if direction == "Dialect → English" else []
         st.markdown(f"""
         <div class="elost-card">
           <div class="elost-output">{result}</div>
-          <div class="elost-meta"><b>Mode:</b> {'Bantayan Island' if location == 'Bantayan' else 'Cebu'}<br>
-          <b>Direction:</b> {direction}<br><b>Sources:</b> {src}</div>
+          <div class="elost-meta"><b>{dialect_name} mode</b> · {direction}<br>Source: {src}</div>
         </div>""", unsafe_allow_html=True)
+        if "[" in result:
+            st.caption("Words in [brackets] were not found in the dictionary, so they were not guessed.")
         if hits:
             st.caption("Linawis markers detected (Baran): " + ", ".join(hits))
-        st.caption("[word] = no match in CSV, not invented.")
 
-# --- footer ---
-st.markdown("---")
-st.caption("Carabio-Sexon (2007) main, Binantayanon (Bantayan). Layague (2016) supplement. Wolff (1972) Cebuano supplement. Baran (2023, 2024) Linawis detection only, not translation. No Sinantapihanun (Santa Fe) lexicon yet.")
-st.caption(" | ".join(f"{k}: {len(v)}" for k, v in d.items()))
+word_ex = get_word_examples(d, location, direction, 9)
+story_ex = get_story_examples(d, location, direction, 6)
+with st.expander(f"Try an example • {len(word_ex) + len(story_ex)} examples", expanded=False):
+    st.caption("Tap one — result will appear above.")
+    st.markdown("**Words**")
+    for i in range(0, len(word_ex), 3):
+        cols = st.columns(3)
+        for col, ex in zip(cols, word_ex[i:i + 3]):
+            col.button(ex, key=f"wex_{direction}_{location}_{ex}",
+                       on_click=cb_example, args=(ex,), use_container_width=True)
+    if story_ex:
+        st.markdown("**Sample sentences from Carabio-Sexon (2007)**")
+        for i in range(0, len(story_ex), 2):
+            cols = st.columns(2)
+            for col, ex in zip(cols, story_ex[i:i + 2]):
+                col.button(ex, key=f"sex_{direction}_{location}_{ex}",
+                           on_click=cb_example, args=(ex,), use_container_width=True)
+    elif location == "Cebu":
+        st.caption("Sentence examples are Bantayanon stories only, so Cebu mode shows words.")
+
+with st.expander("Settings: location", expanded=False):
+    st.radio("Location", ["Use lat/long", "Bantayan", "Cebu"], key="override", horizontal=True,
+             help="Use lat/long = GPS. Bantayan / Cebu = manual switch.")
+    if st.session_state.override == "Use lat/long":
+        st.caption("GPS is primary. ZIP is fallback if GPS is wrong or denied.")
+        st.button("Detect my location", use_container_width=True, on_click=cb_detect)
+        c1, c2 = st.columns(2)
+        c1.text_input("Latitude", key="lat")
+        c2.text_input("Longitude", key="lon")
+        st.text_input("ZIP code (optional fallback)", key="zip_code", placeholder="e.g. 6052", max_chars=4)
+        st.caption("6052 Bantayan · 6053 Madridejos · 6047 Santa Fe · other ZIP = Cebu mode")
+    else:
+        st.caption(f"Manual mode: {st.session_state.override}. GPS, lat/long, and ZIP are hidden.")
+
+with st.expander("About the sources", expanded=False):
+    st.caption("Carabio-Sexon (2007) main, Binantayanon (Bantayan). Layague (2016) supplement. Wolff (1972) Cebuano supplement. Baran (2023, 2024) Linawis detection only, not translation. No Sinantapihanun (Santa Fe) lexicon yet.")
+    st.caption("Sample sentences are short excerpts for educational demonstration, credited to Carabio-Sexon (2007). Source PDFs are not redistributed in this repository.")
+    st.caption(" | ".join(f"{k}: {len(v)}" for k, v in d.items()))
+
+st.markdown("""
+<div class="elost-footer">
+  <b>E-LoST — Escala Location-Sensitive Translator</b> • Special Problem Project<br>
+  Built by Joshua Escala • UP Cebu • MS Computer Science Student<br>
+  Rule-based system. Location-sensitive dictionary translation, word-for-word, not full sentence translation.
+</div>
+""", unsafe_allow_html=True)

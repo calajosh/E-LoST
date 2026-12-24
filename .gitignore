@@ -1,0 +1,4 @@
+sources/
+*.pdf
+__pycache__/
+.streamlit/secrets.toml
