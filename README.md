@@ -36,14 +36,12 @@ Original PDF sources are kept in `sources/`, beside `data/`. The app does not re
 
 | File in `sources/` | Source | Use in E-LoST |
 |---|---|---|
-| `allen2022_bantayanon.pdf` | Allen (2022) | RRL support on Bantayanon as a separate low-resource language. No data extracted. |
-| `fariola2026_language_choice.pdf` | Fariola et al. (2026), Language Choice | RRL support on language choice and location/context. No data extracted. |
-| `zorc1977_cebuan_bisayan.pdf` | Zorc (1977) | RRL support on Bisayan classification. "Cebuan" here is Zorc's branch name, not the language name used in the app. No data extracted. |
+| `allen2022_bantayanon.pdf` | Allen (2022) | Background support that Bantayanon is a separate low-resource language. No data extracted. |
+| `fariola2026_language_choice.pdf` | Fariola et al. (2026), Language Choice | Background support on language choice and location/context. No data extracted. |
+| `zorc1977_cebuan_bisayan.pdf` | Zorc (1977) | Background support on Bisayan classification. "Cebuan" here is Zorc's branch name, not the language name used in the app. No data extracted. |
 | `layague2016_bantayanon_dictionary.pdf` | Layague (2016) | Bantayanon supplement. Extracted to `data/bantayanon_english_features_layague2016.csv`. |
 | `baran2023_amini_ang_linawis.pdf` | Baran (2023), Amini ang Linawis | Linawis (Madridejos) grammatical sketch. Extracted to `data/linawis_amini_features_baran2023.csv` for detection only. |
 | `baran2024_amo_lat.pdf` | Baran (2024), Amo Lat | Linawis second-position discourse particles. Extracted to `data/linawis_amo_lat_features_baran2024.csv` for detection only. |
-
-Carabio-Sexon (2007), the main source, and Wolff (1972), the Cebuano supplement, are cited in the Sources section above. Their extracted data are in `data/` as CSV files. Wolff (1972) was extracted from the GITenberg copy of Project Gutenberg ebook #40074.
 
 ## Limitations
 
